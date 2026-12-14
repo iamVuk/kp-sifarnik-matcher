@@ -1,0 +1,167 @@
+marka,model,generacija,od,do,oznake,motori
+Volkswagen,Golf,4,1997,2003,4|iv|mk4,1.4 benzin|1.6 benzin|1.9 SDI|1.9 TDI
+Volkswagen,Golf,5,2003,2008,5|v|mk5,1.4 benzin|1.6 benzin|1.4 TSI|1.9 TDI|2.0 TDI
+Volkswagen,Golf,6,2008,2012,6|vi|mk6,1.4 TSI|1.6 benzin|1.6 TDI|2.0 TDI
+Volkswagen,Golf,7,2012,2019,7|vii|mk7,1.0 TSI|1.2 TSI|1.4 TSI|1.5 TSI|1.6 TDI|2.0 TDI
+Volkswagen,Golf,8,2019,2026,8|viii|mk8,1.0 TSI|1.5 TSI|2.0 TDI
+Volkswagen,Passat,B5,1996,2005,b5|b5.5,1.9 TDI|2.5 TDI|1.8 T|1.6 benzin
+Volkswagen,Passat,B6,2005,2010,b6,1.9 TDI|2.0 TDI|1.4 TSI|1.8 TSI
+Volkswagen,Passat,B7,2010,2014,b7,1.6 TDI|2.0 TDI|1.4 TSI|1.8 TSI
+Volkswagen,Passat,B8,2014,2023,b8,1.6 TDI|2.0 TDI|1.4 TSI|1.5 TSI
+Volkswagen,Polo,9N,2001,2009,9n|4,1.2 benzin|1.4 benzin|1.4 TDI|1.9 TDI
+Volkswagen,Polo,6R,2009,2017,6r|5,1.2 benzin|1.4 benzin|1.2 TSI|1.2 TDI|1.6 TDI
+Volkswagen,Polo,AW,2017,2026,aw|6,1.0 benzin|1.0 TSI|1.6 TDI
+Volkswagen,Tiguan,1,2007,2016,5n|1|i,1.4 TSI|2.0 TDI
+Volkswagen,Tiguan,2,2016,2024,ad1|2|ii,1.5 TSI|2.0 TDI
+Opel,Astra,G,1998,2004,g,1.4 benzin|1.6 benzin|1.7 DTI|2.0 DTI
+Opel,Astra,H,2004,2010,h,1.4 benzin|1.6 benzin|1.3 CDTI|1.7 CDTI|1.9 CDTI
+Opel,Astra,J,2009,2015,j,1.4 benzin|1.6 benzin|1.4 Turbo|1.7 CDTI|2.0 CDTI
+Opel,Astra,K,2015,2021,k,1.0 benzin|1.4 Turbo|1.6 CDTI
+Opel,Corsa,C,2000,2006,c,1.0 benzin|1.2 benzin|1.4 benzin|1.3 CDTI|1.7 DTI
+Opel,Corsa,D,2006,2014,d,1.0 benzin|1.2 benzin|1.4 benzin|1.3 CDTI
+Opel,Corsa,E,2014,2019,e,1.2 benzin|1.4 benzin|1.3 CDTI
+Opel,Corsa,F,2019,2026,f,1.2 benzin|1.5 dizel
+Opel,Insignia,A,2008,2017,a,1.4 Turbo|1.6 CDTI|2.0 CDTI
+Opel,Insignia,B,2017,2022,b,1.5 benzin|1.6 CDTI|2.0 CDTI
+Opel,Vectra,B,1995,2002,b,1.6 benzin|1.8 benzin|2.0 DTI
+Opel,Vectra,C,2002,2008,c,1.8 benzin|1.9 CDTI|2.2 DTI
+Opel,Zafira,B,2005,2014,b,1.6 benzin|1.7 CDTI|1.9 CDTI
+Škoda,Octavia,1,1996,2010,1|i|tour,1.6 benzin|1.9 TDI
+Škoda,Octavia,2,2004,2013,2|ii,1.6 benzin|1.4 TSI|1.8 TSI|1.6 TDI|1.9 TDI|2.0 TDI
+Škoda,Octavia,3,2012,2020,3|iii,1.2 TSI|1.4 TSI|1.6 TDI|2.0 TDI
+Škoda,Octavia,4,2020,2026,4|iv,1.5 TSI|2.0 TDI
+Škoda,Fabia,1,1999,2007,1|i,1.2 benzin|1.4 benzin|1.4 TDI|1.9 TDI
+Škoda,Fabia,2,2007,2014,2|ii,1.2 benzin|1.4 benzin|1.4 TDI|1.6 TDI|1.9 TDI
+Škoda,Fabia,3,2014,2021,3|iii,1.0 benzin|1.0 TSI|1.2 TSI|1.4 TDI
+Škoda,Superb,2,2008,2015,2|ii,1.4 TSI|1.8 TSI|1.6 TDI|2.0 TDI
+Škoda,Superb,3,2015,2023,3|iii,1.4 TSI|1.5 TSI|1.6 TDI|2.0 TDI
+Škoda,Rapid,1,2012,2019,,1.2 TSI|1.6 TDI
+Audi,A3,8L,1996,2003,8l,1.6 benzin|1.8 T|1.9 TDI
+Audi,A3,8P,2003,2012,8p,1.6 benzin|1.4 TFSI|1.9 TDI|2.0 TDI
+Audi,A3,8V,2012,2020,8v,1.4 TFSI|1.6 TDI|2.0 TDI
+Audi,A3,8Y,2020,2026,8y,1.5 TFSI|2.0 TDI
+Audi,A4,B5,1994,2001,b5,1.6 benzin|1.8 T|1.9 TDI|2.5 TDI
+Audi,A4,B6,2000,2004,b6,2.0 benzin|1.9 TDI|2.5 TDI
+Audi,A4,B7,2004,2008,b7,2.0 TFSI|1.9 TDI|2.0 TDI
+Audi,A4,B8,2007,2015,b8,1.8 TFSI|2.0 TFSI|2.0 TDI|3.0 TDI
+Audi,A4,B9,2015,2026,b9,2.0 TFSI|2.0 TDI
+Audi,A6,C5,1997,2004,c5,1.9 TDI|2.5 TDI
+Audi,A6,C6,2004,2011,c6,2.0 TDI|2.7 TDI|3.0 TDI
+Audi,A6,C7,2011,2018,c7,2.0 TDI|3.0 TDI
+Audi,A6,C8,2018,2026,c8,2.0 TDI|3.0 TDI
+BMW,Serija 3,E46,1998,2006,e46,318i|320d|330d
+BMW,Serija 3,E90,2005,2012,e90|e91|e92|e93,318d|320d|330d|320i
+BMW,Serija 3,F30,2012,2019,f30|f31,316d|318d|320d|320i
+BMW,Serija 3,G20,2019,2026,g20|g21,318d|320d|320i
+BMW,Serija 5,E39,1995,2004,e39,520i|525d|530d
+BMW,Serija 5,E60,2003,2010,e60|e61,520d|525d|530d
+BMW,Serija 5,F10,2010,2017,f10|f11,520d|525d|530d
+BMW,Serija 5,G30,2017,2023,g30|g31,520d|530d
+BMW,X5,E53,1999,2006,e53,X5 3.0d|X5 3.0i
+BMW,X5,E70,2006,2013,e70,X5 30d|X5 40d
+BMW,X5,F15,2013,2018,f15,X5 30d|X5 40d
+BMW,X5,G05,2018,2026,g05,X5 30d|X5 40d
+Mercedes-Benz,C klasa,W203,2000,2007,w203,C 180|C 200|C 200 CDI|C 220 CDI|C 270 CDI
+Mercedes-Benz,C klasa,W204,2007,2014,w204,C 180|C 200|C 200 CDI|C 220 CDI
+Mercedes-Benz,C klasa,W205,2014,2021,w205,C 180|C 200|C 200 d|C 220 d
+Mercedes-Benz,C klasa,W206,2021,2026,w206,C 200|C 220 d
+Mercedes-Benz,E klasa,W211,2002,2009,w211,E 200|E 220 CDI|E 270 CDI|E 320 CDI
+Mercedes-Benz,E klasa,W212,2009,2016,w212,E 200|E 220 CDI|E 350 CDI
+Mercedes-Benz,E klasa,W213,2016,2023,w213,E 200|E 220 d
+Mercedes-Benz,A klasa,W169,2004,2012,w169,A 160 CDI|A 180 CDI|A 180
+Mercedes-Benz,A klasa,W176,2012,2018,w176,A 180|A 180 CDI|A 200
+Mercedes-Benz,A klasa,W177,2018,2026,w177,A 180 d|A 200
+Renault,Clio,2,1998,2005,2|ii,1.2 benzin|1.4 benzin|1.5 dCi
+Renault,Clio,3,2005,2012,3|iii,1.2 benzin|1.4 benzin|1.5 dCi
+Renault,Clio,4,2012,2019,4|iv,1.2 benzin|0.9 TCe|1.5 dCi
+Renault,Clio,5,2019,2026,5|v,1.0 TCe|1.5 dCi
+Renault,Megane,2,2002,2009,2|ii,1.4 benzin|1.6 benzin|1.5 dCi|1.9 dCi
+Renault,Megane,3,2008,2016,3|iii,1.6 benzin|1.5 dCi|1.9 dCi
+Renault,Megane,4,2016,2023,4|iv,1.2 TCe|1.3 TCe|1.5 dCi
+Renault,Kangoo,1,1997,2008,1|i,1.2 benzin|1.4 benzin|1.5 dCi
+Renault,Kangoo,2,2008,2021,2|ii,1.6 benzin|1.5 dCi
+Peugeot,206,1,1998,2012,,1.1 benzin|1.4 benzin|1.4 HDi|2.0 HDi
+Peugeot,207,1,2006,2014,,1.4 benzin|1.6 VTi|1.4 HDi|1.6 HDi
+Peugeot,307,1,2001,2008,,1.4 benzin|1.6 benzin|1.6 HDi|2.0 HDi
+Peugeot,308,T7,2007,2013,t7|1|i,1.6 VTi|1.6 HDi
+Peugeot,308,T9,2013,2021,t9|2|ii,1.2 PureTech|1.6 BlueHDi|1.5 BlueHDi
+Citroën,C3,1,2002,2009,1|i,1.1 benzin|1.4 benzin|1.4 HDi
+Citroën,C3,2,2009,2016,2|ii,1.4 benzin|1.4 HDi|1.6 HDi
+Citroën,C3,3,2016,2026,3|iii,1.2 PureTech|1.6 BlueHDi|1.5 BlueHDi
+Citroën,C4,1,2004,2010,1|i,1.4 benzin|1.6 benzin|1.6 HDi|2.0 HDi
+Citroën,C4,2,2010,2018,2|ii,1.6 VTi|1.6 HDi|1.6 BlueHDi
+Citroën,Berlingo,1,1996,2008,1|i,1.4 benzin|1.9 D|2.0 HDi
+Citroën,Berlingo,2,2008,2018,2|ii,1.6 benzin|1.6 HDi|1.6 BlueHDi
+Fiat,Punto,2,1999,2010,2|ii|classic,1.2 benzin|1.3 Multijet|1.9 JTD
+Fiat,Punto,Grande,2005,2018,grande|evo|3,1.2 benzin|1.4 benzin|1.3 Multijet
+Fiat,500,1,2007,2026,,1.2 benzin|0.9 TwinAir|1.3 Multijet
+Fiat,Doblo,1,2000,2010,1|i,1.4 benzin|1.9 JTD|1.3 Multijet
+Fiat,Doblo,2,2010,2022,2|ii,1.4 benzin|1.3 Multijet|1.6 Multijet
+Fiat,Panda,2,2003,2012,2|ii,1.1 benzin|1.2 benzin|1.3 Multijet
+Fiat,Panda,3,2011,2026,3|iii,1.2 benzin|0.9 TwinAir|1.3 Multijet
+Ford,Focus,1,1998,2004,1|i|mk1,1.4 benzin|1.6 benzin|1.8 TDCi
+Ford,Focus,2,2004,2011,2|ii|mk2,1.4 benzin|1.6 benzin|1.6 TDCi|1.8 TDCi|2.0 TDCi
+Ford,Focus,3,2011,2018,3|iii|mk3,1.6 benzin|1.0 EcoBoost|1.6 TDCi|1.5 TDCi|2.0 TDCi
+Ford,Focus,4,2018,2025,4|iv|mk4,1.0 EcoBoost|1.5 EcoBoost|1.5 TDCi
+Ford,Fiesta,Mk6,2002,2008,mk6|6,1.25 benzin|1.4 benzin|1.4 TDCi
+Ford,Fiesta,Mk7,2008,2017,mk7|7,1.25 benzin|1.4 benzin|1.0 EcoBoost|1.4 TDCi|1.6 TDCi
+Ford,Fiesta,Mk8,2017,2023,mk8|8,1.0 EcoBoost|1.5 TDCi
+Ford,Mondeo,Mk3,2000,2007,mk3|3,1.8 benzin|2.0 benzin|2.0 TDCi
+Ford,Mondeo,Mk4,2007,2014,mk4|4,1.6 benzin|2.0 benzin|1.8 TDCi|2.0 TDCi
+Ford,Mondeo,Mk5,2014,2022,mk5|5,1.5 EcoBoost|2.0 TDCi
+Toyota,Yaris,2,2005,2011,2|ii,1.0 benzin|1.3 benzin|1.4 D-4D
+Toyota,Yaris,3,2011,2020,3|iii,1.0 benzin|1.3 benzin|1.5 hibrid|1.4 D-4D
+Toyota,Yaris,4,2020,2026,4|iv,1.0 benzin|1.5 hibrid
+Toyota,Corolla,E12,2001,2007,e12,1.4 benzin|1.6 benzin|1.4 D-4D|2.0 D-4D
+Toyota,Corolla,E15,2006,2013,e15,1.4 benzin|1.6 benzin|1.4 D-4D|2.0 D-4D
+Toyota,Corolla,E21,2018,2026,e21,1.8 hibrid|2.0 hibrid|1.2 benzin
+Hyundai,i30,FD,2007,2012,fd|1|i,1.4 benzin|1.6 benzin|1.6 CRDi
+Hyundai,i30,GD,2012,2017,gd|2|ii,1.4 benzin|1.6 benzin|1.6 CRDi
+Hyundai,i30,PD,2017,2026,pd|3|iii,1.0 T-GDI|1.4 benzin|1.6 CRDi
+Hyundai,Tucson,1,2004,2010,1|i,2.0 benzin|2.0 CRDi
+Hyundai,Tucson,TL,2015,2020,tl|3,1.6 benzin|1.7 CRDi|2.0 CRDi
+Hyundai,Tucson,NX4,2020,2026,nx4|4,1.6 T-GDI|1.6 CRDi
+Kia,Ceed,ED,2006,2012,ed|1|i,1.4 benzin|1.6 benzin|1.6 CRDi
+Kia,Ceed,JD,2012,2018,jd|2|ii,1.4 benzin|1.6 benzin|1.6 CRDi
+Kia,Ceed,CD,2018,2026,cd|3|iii,1.0 T-GDI|1.4 benzin|1.6 CRDi
+Kia,Sportage,2,2004,2010,2|ii,2.0 benzin|2.0 CRDi
+Kia,Sportage,3,2010,2016,3|iii,1.6 benzin|1.7 CRDi|2.0 CRDi
+Kia,Sportage,4,2016,2021,4|iv,1.6 benzin|1.7 CRDi|2.0 CRDi
+Kia,Sportage,5,2021,2026,5|v,1.6 T-GDI|1.6 CRDi
+Dacia,Sandero,1,2008,2012,1|i,1.2 benzin|1.4 benzin|1.5 dCi
+Dacia,Sandero,2,2012,2020,2|ii,1.2 benzin|0.9 TCe|1.5 dCi
+Dacia,Sandero,3,2020,2026,3|iii,1.0 benzin|1.0 TCe
+Dacia,Logan,1,2004,2012,1|i,1.4 benzin|1.6 benzin|1.5 dCi
+Dacia,Logan,2,2012,2020,2|ii,1.2 benzin|0.9 TCe|1.5 dCi
+Dacia,Logan,3,2020,2026,3|iii,1.0 benzin|1.0 TCe
+Dacia,Duster,1,2010,2017,1|i,1.6 benzin|1.5 dCi
+Dacia,Duster,2,2017,2024,2|ii,1.0 TCe|1.3 TCe|1.5 dCi
+Seat,Leon,1M,1999,2005,1m|1|i,1.4 benzin|1.6 benzin|1.9 TDI
+Seat,Leon,1P,2005,2012,1p|2|ii,1.4 benzin|1.6 benzin|1.4 TSI|1.9 TDI|2.0 TDI|1.6 TDI
+Seat,Leon,5F,2012,2020,5f|3|iii,1.2 TSI|1.4 TSI|1.6 TDI|2.0 TDI
+Seat,Ibiza,6L,2002,2008,6l,1.2 benzin|1.4 benzin|1.4 TDI|1.9 TDI
+Seat,Ibiza,6J,2008,2017,6j,1.2 benzin|1.4 benzin|1.2 TSI|1.2 TDI|1.6 TDI
+Seat,Ibiza,6F,2017,2026,6f,1.0 benzin|1.0 TSI|1.6 TDI
+Zastava,Yugo,1,1980,2008,,1.1 benzin|1.3 benzin
+Zastava,101,1,1971,2008,,1.1 benzin|1.3 benzin
+Zastava,Florida,1,1988,2008,,1.4 benzin|1.6 benzin
+Mazda,3,BK,2003,2009,bk,1.6 benzin|2.0 benzin|1.6 dizel|2.0 dizel
+Mazda,3,BL,2009,2013,bl,1.6 benzin|2.0 benzin|1.6 dizel|2.2 dizel
+Mazda,3,BM,2013,2019,bm,2.0 benzin|1.5 dizel|2.2 dizel
+Mazda,6,GG,2002,2008,gg,1.8 benzin|2.0 benzin|2.0 dizel
+Mazda,6,GH,2008,2012,gh,1.8 benzin|2.0 benzin|2.2 dizel
+Mazda,6,GJ,2012,2023,gj,2.0 benzin|2.2 dizel
+Nissan,Qashqai,J10,2006,2013,j10|1|i,1.6 benzin|1.5 dCi|2.0 dCi
+Nissan,Qashqai,J11,2013,2021,j11|2|ii,1.2 DIG-T|1.5 dCi|1.6 dCi
+Nissan,Qashqai,J12,2021,2026,j12|3|iii,1.3 DIG-T
+Nissan,Micra,K12,2002,2010,k12,1.2 benzin|1.4 benzin|1.5 dCi
+Nissan,Micra,K13,2010,2017,k13,1.2 benzin
+Suzuki,Swift,2,2004,2010,2|ii,1.3 benzin|1.3 DDiS
+Suzuki,Swift,3,2010,2017,3|iii,1.2 benzin|1.3 DDiS
+Suzuki,Swift,4,2017,2024,4|iv,1.2 benzin|1.0 Boosterjet
+Suzuki,Vitara,1,2015,2026,,1.6 benzin|1.4 Boosterjet|1.6 DDiS
+Honda,Civic,8,2005,2011,8|viii,1.4 benzin|1.8 benzin|2.2 i-CTDi
+Honda,Civic,9,2011,2017,9|ix,1.4 benzin|1.8 benzin|1.6 i-DTEC|2.2 i-DTEC
+Citroën,C4 Picasso,1,2006,2013,1|i,1.6 benzin|1.6 HDi|2.0 HDi
+Citroën,C4 Picasso,2,2013,2018,2|ii,1.2 PureTech|1.6 BlueHDi
+Honda,Civic,10,2017,2021,10|x,1.0 benzin|1.5 benzin|1.6 i-DTEC

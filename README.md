@@ -2,6 +2,8 @@
 
 Alat koji iz slobodno napisanog naslova oglasa za auto prepoznaje **tačnu stavku iz šifarnika**: marku, model, generaciju i motor, uz ocenu koliko je siguran. Ono u šta je siguran ide automatski, a ostalo ide u red za ručnu proveru, gde čovek odluči i po potrebi jednim klikom dopuni šifarnik.
 
+**Živa verzija, radi u pregledaču bez instalacije:** https://iamvuk.github.io/kp-sifarnik-matcher/
+
 ```
 "folcvagen golf 7 1.6tdi 2015 karavan"
   -> Volkswagen · Golf · Golf 7 (2012–2019) · 1.6 TDI · karavan · sigurnost 99% · AUTOMATSKI
@@ -78,6 +80,7 @@ Spaja se samo ono za šta je alat siguran. „Tiger” je samo brend i postoji u
 ```
 app.py                     demo (web server iz standardne biblioteke) 
 static/                    izgled demoa (HTML, CSS, JavaScript)
+docs/                      živa verzija za GitHub Pages (isti Python kod, pokreće se u pregledaču)
 sifarnik/
   normalizacija.py         čišćenje teksta: ćirilica, dijakritika, "1,6tdi" -> "1.6 tdi"
   sifarnik.py              CSV -> SQLite baza -> objekti u memoriji
@@ -91,6 +94,7 @@ podaci/primer_sa_slike.txt 10 zapisa sa slike iz KP oglasa
 podaci/oglasi_test.csv     400 izmišljenih "prljavih" naslova sa tačnim odgovorima
 podaci/zlatni_uzorak.csv   70 naslova sa ručno upisanim tačnim odgovorima
 sql/upiti.sql              primeri SQL upita
+skripte/napravi_web.py     kopira sifarnik/ i šifarnike u docs/py/ (pokreni posle izmene koda ili CSV-a)
 tests/                     pytest testovi
 ```
 

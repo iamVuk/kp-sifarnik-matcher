@@ -1,0 +1,15 @@
+[
+  "sifarnik/__init__.py",
+  "sifarnik/normalizacija.py",
+  "sifarnik/sifarnik.py",
+  "sifarnik/matcher.py",
+  "sifarnik/proizvodi.py",
+  "podaci/sifarnik/generacije.csv",
+  "podaci/sifarnik/marke.csv",
+  "podaci/sifarnik/modeli.csv",
+  "podaci/sifarnik/motori.csv",
+  "podaci/sifarnik/proizvodi.csv",
+  "podaci/sifarnik/proizvodi_marke.csv",
+  "podaci/sifarnik/zamene_reci.csv",
+  "podaci/primer_sa_slike.txt"
+]

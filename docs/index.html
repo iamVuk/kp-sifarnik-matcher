@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Šifarnik matcher: prepoznavanje proizvoda iz naslova oglasa</title>
+  <meta name="description" content="Iz slobodno napisanog naslova oglasa prepoznaje tačan proizvod iz šifarnika (kategorija, marka, model) ili ga šalje na ručnu proveru, uz razlog.">
+  <link rel="preload" href="fontovi/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fontovi/inter-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Šifarnik matcher: <span>prepoznavanje proizvoda iz naslova oglasa</span></h1>
+      <p class="uvod">Upiši naslov oglasa onako kako ga ljudi pišu. Alat ga poveže sa tačnim proizvodom
+        iz šifarnika, ili ga pošalje na ručnu proveru i kaže zašto. Sve radi u tvom pregledaču:
+        isti Python kod kao u repozitorijumu, bez servera.</p>
+    </header>
+
+    <div id="ucitavanje" class="ucitavanje" role="status" aria-live="polite">
+      <span class="tockic" aria-hidden="true"></span>
+      <span id="ucitavanje-tekst">Učitavam Python u pregledaču (nekoliko sekundi)…</span>
+    </div>
+
+    <section class="kartica" aria-labelledby="naslov-postavi">
+      <h2 id="naslov-postavi">Postavi oglas</h2>
+      <div class="polja">
+        <label class="polje naslov-polje">
+          <span>Naslov oglasa</span>
+          <input id="naslov" type="text" autocomplete="off" spellcheck="false"
+                 placeholder="npr. PRODAJEM PASATA B6 1.9 tdi" disabled>
+        </label>
+        <label class="polje">
+          <span>Kategorija</span>
+          <select id="kategorija" disabled>
+            <option value="">Sve kategorije</option>
+            <option value="automobili">Automobili</option>
+            <option value="telefoni">Telefoni</option>
+            <option value="gume">Gume</option>
+            <option value="patike">Patike</option>
+          </select>
+        </label>
+      </div>
+
+      <div id="predlog" class="predlog" aria-live="polite">
+        <p class="prazno">Predlog proizvoda se pojavljuje ovde dok kucaš.</p>
+      </div>
+
+      <h3>Primeri</h3>
+      <div id="primeri" class="primeri">
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Telefoni</span>
+          <div class="dugmici">
+            <button type="button" disabled>Ajfon 13 pro maks</button>
+            <button type="button" disabled>iPhone13ProMax</button>
+            <button type="button" disabled>SM-S911B</button>
+            <button type="button" disabled>Galaxy S23 Ultra</button>
+          </div>
+        </div>
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Automobili</span>
+          <div class="dugmici">
+            <button type="button" disabled>Stojadin</button>
+            <button type="button" disabled>PRODAJEM PASATA B6 1.9 tdi</button>
+            <button type="button" disabled>folcvagen golf 7</button>
+            <button type="button" disabled>Citroen C4 Picasso 1.6 HDi</button>
+          </div>
+        </div>
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Gume</span>
+          <div class="dugmici">
+            <button type="button" disabled>Tigar Winter 1</button>
+          </div>
+        </div>
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Patike</span>
+          <div class="dugmici">
+            <button type="button" disabled>Nike Air Max 90</button>
+            <button type="button" disabled>najk ermaks</button>
+          </div>
+        </div>
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Zamke</span>
+          <div class="dugmici">
+            <button type="button" disabled>Tiger</button>
+            <button type="button" disabled>frižider Gorenje</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kartica" aria-labelledby="naslov-deset">
+      <h2 id="naslov-deset">Koliko ima različitih proizvoda?</h2>
+      <p class="opis">Deset zapisa sa jedne slike: neki su isti proizvod napisan na različite načine,
+        a neki su nejasni. Alat spaja samo ono u šta je siguran, a ostalo šalje na ručnu proveru.</p>
+      <ol id="deset-lista" class="deset-lista"></ol>
+      <div class="polja red">
+        <button id="deset" type="button" class="glavno" disabled>10 zapisa sa slike</button>
+        <label class="polje uz-dugme">
+          <span>Kategorija za sve zapise</span>
+          <select id="deset-kategorija" disabled>
+            <option value="">Bez kategorije</option>
+            <option value="automobili">Automobili</option>
+            <option value="telefoni">Telefoni</option>
+            <option value="gume">Gume</option>
+            <option value="patike">Patike</option>
+          </select>
+        </label>
+      </div>
+      <div id="deset-rezultat" aria-live="polite"></div>
+    </section>
+
+    <section class="kartica" aria-labelledby="naslov-katalog">
+      <details id="katalog-okvir">
+        <summary><h2 id="naslov-katalog">Šta šifarnik zna</h2> <span id="katalog-brojevi" class="sitno"></span></summary>
+        <div id="katalog"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    Vuk Šeovac · <a href="https://github.com/iamVuk/kp-sifarnik-matcher">kod na GitHub-u</a>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/pyodide@314.0.8/pyodide.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
