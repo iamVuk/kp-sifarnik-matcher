@@ -99,5 +99,6 @@ def normalizuj_zapis(tekst: str) -> str:
     """Isto kao normalizuj(), ali prvo razdvoji reči spojene velikim slovom.
 
     "iPhone13ProMax" -> "iphone 13 pro max",  "SM-S911B" -> "sm s911b"
+    Znak "+" postaje reč "plus" ("S21+" -> "s21 plus"), jer je deo naziva modela.
     """
-    return normalizuj(razdvoji_spojene_reci(tekst))
+    return normalizuj(razdvoji_spojene_reci(tekst.replace("+", " plus ")))

@@ -165,3 +165,6 @@ Honda,Civic,9,2011,2017,9|ix,1.4 benzin|1.8 benzin|1.6 i-DTEC|2.2 i-DTEC
 Citroën,C4 Picasso,1,2006,2013,1|i,1.6 benzin|1.6 HDi|2.0 HDi
 Citroën,C4 Picasso,2,2013,2018,2|ii,1.2 PureTech|1.6 BlueHDi
 Honda,Civic,10,2017,2021,10|x,1.0 benzin|1.5 benzin|1.6 i-DTEC
+Volkswagen,Golf,1,1974,1983,1|i|mk1,1.1 benzin|1.6 benzin|1.6 D
+Volkswagen,Golf,2,1983,1991,2|ii|mk2,1.3 benzin|1.6 benzin|1.8 benzin|1.6 D
+Volkswagen,Golf,3,1991,1997,3|iii|mk3,1.4 benzin|1.6 benzin|1.8 benzin|1.9 D|1.9 TDI

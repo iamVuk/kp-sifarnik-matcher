@@ -1,6 +1,69 @@
 kategorija,marka,model,aliasi,kodovi
-telefoni,Apple,iPhone 13 Pro Max,iphone 13 pro max,
-telefoni,Samsung,Galaxy S23,galaxy s23|samsung s23,SM-S911B
-telefoni,Samsung,Galaxy S23 Ultra,galaxy s23 ultra|s23 ultra,SM-S918B
+telefoni,Apple,iPhone X,iphone x|iphone 10,
+telefoni,Apple,iPhone XR,iphone xr|iphone 10r,
+telefoni,Apple,iPhone XS,iphone xs|iphone 10s,
+telefoni,Apple,iPhone XS Max,iphone xs max|iphone 10s max,
+telefoni,Apple,iPhone 11,iphone 11,
+telefoni,Apple,iPhone 11 Pro,iphone 11 pro,
+telefoni,Apple,iPhone 11 Pro Max,iphone 11 pro max|iphone 11 promax,
+telefoni,Apple,iPhone 12,iphone 12,
+telefoni,Apple,iPhone 12 mini,iphone 12 mini,
+telefoni,Apple,iPhone 12 Pro,iphone 12 pro,
+telefoni,Apple,iPhone 12 Pro Max,iphone 12 pro max|iphone 12 promax,
+telefoni,Apple,iPhone 13,iphone 13,
+telefoni,Apple,iPhone 13 mini,iphone 13 mini,
+telefoni,Apple,iPhone 13 Pro,iphone 13 pro,
+telefoni,Apple,iPhone 13 Pro Max,iphone 13 pro max|iphone 13 promax,
+telefoni,Apple,iPhone 14,iphone 14,
+telefoni,Apple,iPhone 14 Plus,iphone 14 plus,
+telefoni,Apple,iPhone 14 Pro,iphone 14 pro,
+telefoni,Apple,iPhone 14 Pro Max,iphone 14 pro max|iphone 14 promax,
+telefoni,Apple,iPhone 15,iphone 15,
+telefoni,Apple,iPhone 15 Plus,iphone 15 plus,
+telefoni,Apple,iPhone 15 Pro,iphone 15 pro,
+telefoni,Apple,iPhone 15 Pro Max,iphone 15 pro max|iphone 15 promax,
+telefoni,Apple,iPhone 16,iphone 16,
+telefoni,Apple,iPhone 16 Plus,iphone 16 plus,
+telefoni,Apple,iPhone 16 Pro,iphone 16 pro,
+telefoni,Apple,iPhone 16 Pro Max,iphone 16 pro max|iphone 16 promax,
+telefoni,Apple,iPhone 17,iphone 17,
+telefoni,Apple,iPhone 17 Pro,iphone 17 pro,
+telefoni,Apple,iPhone 17 Pro Max,iphone 17 pro max|iphone 17 promax,
+telefoni,Apple,iPhone 18 Pro,iphone 18 pro,
+telefoni,Apple,iPhone 18 Pro Max,iphone 18 pro max|iphone 18 promax,
+telefoni,Apple,"iPhone SE (2. generacija, 2020)",iphone se 2020|iphone se 2,
+telefoni,Apple,"iPhone SE (3. generacija, 2022)",iphone se 2022|iphone se 3,
+telefoni,Apple,iPhone 16e,iphone 16e|iphone 16 e,
+telefoni,Apple,iPhone 17e,iphone 17e|iphone 17 e,
+telefoni,Apple,iPhone Air,iphone air,
+telefoni,Apple,iPhone Duo,iphone duo,
+telefoni,Samsung,Galaxy S20,galaxy s20|samsung s20|samsung galaxy s20,SM-G981B|SM-G980F
+telefoni,Samsung,Galaxy S20+,galaxy s20 plus|samsung s20 plus|samsung galaxy s20 plus|s20 plus,SM-G986B|SM-G985F
+telefoni,Samsung,Galaxy S20 Ultra,galaxy s20 ultra|samsung s20 ultra|samsung galaxy s20 ultra|s20 ultra,SM-G988B
+telefoni,Samsung,Galaxy S20 FE,galaxy s20 fe|samsung s20 fe|samsung galaxy s20 fe|s20 fe,SM-G781B|SM-G780F
+telefoni,Samsung,Galaxy S21,galaxy s21|samsung s21|samsung galaxy s21,SM-G991B
+telefoni,Samsung,Galaxy S21+,galaxy s21 plus|samsung s21 plus|samsung galaxy s21 plus|s21 plus,SM-G996B
+telefoni,Samsung,Galaxy S21 Ultra,galaxy s21 ultra|samsung s21 ultra|samsung galaxy s21 ultra|s21 ultra,SM-G998B
+telefoni,Samsung,Galaxy S21 FE,galaxy s21 fe|samsung s21 fe|samsung galaxy s21 fe|s21 fe,SM-G990B
+telefoni,Samsung,Galaxy S22,galaxy s22|samsung s22|samsung galaxy s22,SM-S901B
+telefoni,Samsung,Galaxy S22+,galaxy s22 plus|samsung s22 plus|samsung galaxy s22 plus|s22 plus,SM-S906B
+telefoni,Samsung,Galaxy S22 Ultra,galaxy s22 ultra|samsung s22 ultra|samsung galaxy s22 ultra|s22 ultra,SM-S908B
+telefoni,Samsung,Galaxy S23,galaxy s23|samsung s23|samsung galaxy s23,SM-S911B
+telefoni,Samsung,Galaxy S23+,galaxy s23 plus|samsung s23 plus|samsung galaxy s23 plus|s23 plus,SM-S916B
+telefoni,Samsung,Galaxy S23 Ultra,galaxy s23 ultra|samsung s23 ultra|samsung galaxy s23 ultra|s23 ultra,SM-S918B
+telefoni,Samsung,Galaxy S23 FE,galaxy s23 fe|samsung s23 fe|samsung galaxy s23 fe|s23 fe,SM-S711B
+telefoni,Samsung,Galaxy S24,galaxy s24|samsung s24|samsung galaxy s24,SM-S921B
+telefoni,Samsung,Galaxy S24+,galaxy s24 plus|samsung s24 plus|samsung galaxy s24 plus|s24 plus,SM-S926B
+telefoni,Samsung,Galaxy S24 Ultra,galaxy s24 ultra|samsung s24 ultra|samsung galaxy s24 ultra|s24 ultra,SM-S928B
+telefoni,Samsung,Galaxy S24 FE,galaxy s24 fe|samsung s24 fe|samsung galaxy s24 fe|s24 fe,SM-S721B
+telefoni,Samsung,Galaxy S25,galaxy s25|samsung s25|samsung galaxy s25,SM-S931B
+telefoni,Samsung,Galaxy S25+,galaxy s25 plus|samsung s25 plus|samsung galaxy s25 plus|s25 plus,SM-S936B
+telefoni,Samsung,Galaxy S25 Ultra,galaxy s25 ultra|samsung s25 ultra|samsung galaxy s25 ultra|s25 ultra,SM-S938B
+telefoni,Samsung,Galaxy S25 Edge,galaxy s25 edge|samsung s25 edge|samsung galaxy s25 edge|s25 edge,SM-S937B
+telefoni,Samsung,Galaxy S25 FE,galaxy s25 fe|samsung s25 fe|samsung galaxy s25 fe|s25 fe,SM-S731B
+telefoni,Samsung,Galaxy S26,galaxy s26|samsung s26|samsung galaxy s26,SM-S942B
+telefoni,Samsung,Galaxy S26+,galaxy s26 plus|samsung s26 plus|samsung galaxy s26 plus|s26 plus,SM-S947B
+telefoni,Samsung,Galaxy S26 Ultra,galaxy s26 ultra|samsung s26 ultra|samsung galaxy s26 ultra|s26 ultra,SM-S948B
+telefoni,Samsung,Galaxy S26 FE,galaxy s26 fe|samsung s26 fe|samsung galaxy s26 fe|s26 fe,SM-S741B
 gume,Tigar,Winter 1,winter 1,
 patike,Nike,Air Max 90,air max 90|airmax 90,

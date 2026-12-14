@@ -76,3 +76,16 @@ def test_normalizacija_spojenih_reci():
 def test_zamene_reci(sp):
     assert sp.tokeni("Ajfon 13 pro maks") == ["iphone", "13", "pro", "max"]
     assert sp.tokeni("najk ermaks") == ["nike", "air", "max"]
+
+
+def test_plus_u_nazivu_modela(m, sp):
+    assert normalizuj_zapis("Galaxy S21+") == "galaxy s21 plus"
+    assert prepoznaj_zapis("samsung s21+", m, sp).proizvod == "Samsung Galaxy S21+"
+    assert prepoznaj_zapis("samsung s21", m, sp).proizvod == "Samsung Galaxy S21"
+
+
+def test_svi_iphone_modeli_od_x(m, sp):
+    assert prepoznaj_zapis("ajfon 12 mini", m, sp).proizvod == "Apple iPhone 12 mini"
+    assert prepoznaj_zapis("iphone 13 pro", m, sp).proizvod == "Apple iPhone 13 Pro"
+    assert prepoznaj_zapis("Ajfon 13 pro maks", m, sp).proizvod == "Apple iPhone 13 Pro Max"
+    assert prepoznaj_zapis("iphone 10", m, sp).proizvod == "Apple iPhone X"
