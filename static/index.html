@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Šifarnik matcher – prepoznavanje modela auta iz naslova oglasa</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1>Šifarnik matcher</h1>
+  <p class="podnaslov">Iz slobodnog naslova oglasa prepoznaje tačnu marku, model, generaciju i motor iz šifarnika, sa ocenom sigurnosti.</p>
+  <nav>
+    <button class="tab aktivan" data-tab="oglas">1. Postavi oglas</button>
+    <button class="tab" data-tab="batch">2. Obrada CSV-a</button>
+    <button class="tab" data-tab="red">3. Ručna provera <span id="broj-red" class="znacka"></span></button>
+    <button class="tab" data-tab="kvalitet">4. Kvalitet šifarnika</button>
+    <button class="tab" data-tab="proizvodi">5. Koliko proizvoda?</button>
+  </nav>
+</header>
+
+<main>
+  <!-- 1. Forma za postavljanje oglasa -->
+  <section id="oglas" class="panel aktivan">
+    <p class="uputstvo">Kucaj naslov kao prodavac (sa greškama, skraćenicama, ćirilicom...). Ispod se odmah pojavljuju tačne stavke iz šifarnika.</p>
+    <div class="polje-omot">
+      <label for="naslov">Naslov oglasa</label>
+      <input id="naslov" type="text" autocomplete="off" placeholder="npr. folcvagen golf 7 1.6tdi 2015 karavan">
+      <div class="primeri">Probaj:
+        <a href="#" class="primer">golf 7 1.6tdi 2015</a>
+        <a href="#" class="primer">ГОЛФ 5 1.9 ТДИ 2006</a>
+        <a href="#" class="primer">bmw e90 320d</a>
+        <a href="#" class="primer">octavia 1.9 tdi 2005</a>
+        <a href="#" class="primer">mercedes c 220 cdi w204</a>
+        <a href="#" class="primer">stojadin 101</a>
+      </div>
+      <ul id="predlozi" class="predlozi"></ul>
+    </div>
+    <div id="prepoznato" class="kartica skriveno"></div>
+  </section>
+
+  <!-- 2. Batch obrada -->
+  <section id="batch" class="panel">
+    <p class="uputstvo">Obradi ceo fajl odjednom. CSV mora imati kolonu <code>naslov</code>. Ako ima i kolone sa tačnim odgovorima (<code>tacan_model</code>...), odmah se meri tačnost.</p>
+    <div class="dugmad">
+      <button data-izvor="zlatni" class="pokreni glavno">Ručno proveren uzorak (70)</button>
+      <button data-izvor="test" class="pokreni">Test skup (400)</button>
+      <label class="dugme-fajl">Moj CSV… <input id="fajl" type="file" accept=".csv"></label>
+    </div>
+    <div id="batch-rezultat"></div>
+  </section>
+
+  <!-- 3. Red za ručnu proveru -->
+  <section id="red" class="panel">
+    <p class="uputstvo">Ovde završava sve što alat nije siguran da zna. Čovek potvrdi ili ispravi, a ako vidi novu reč (npr. „pezo”), doda je u šifarnik jednim klikom.</p>
+    <div id="red-sadrzaj"></div>
+  </section>
+
+  <!-- 4. Kvalitet šifarnika -->
+  <section id="kvalitet" class="panel">
+    <div id="kvalitet-sadrzaj"></div>
+  </section>
+  <!-- 5. Koliko različitih proizvoda (pitanje iz KP oglasa) -->
+  <section id="proizvodi" class="panel">
+    <p class="uputstvo">Nalepi zapise, jedan po redu. Kategorija može posle uspravne crte, npr. <code>Tiger | gume</code>. Alat spaja samo zapise za koje je siguran da su isti proizvod, a ostale šalje na ručnu proveru sa razlogom.</p>
+    <textarea id="lista" rows="10" placeholder="Stojadin&#10;Zastava 101&#10;iPhone13ProMax"></textarea>
+    <div class="dugmad">
+      <button id="primer-slika">Primer sa slike iz KP oglasa</button>
+      <label>Kategorija za sve redove:
+        <select id="kategorija-sve"><option value="">nepoznata</option><option>automobili</option><option>telefoni</option><option>gume</option><option>patike</option></select>
+      </label>
+      <button id="prebroj" class="glavno">Prebroj proizvode</button>
+    </div>
+    <div id="proizvodi-rezultat"></div>
+  </section>
+</main>
+
+<div id="poruka" class="poruka skriveno"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

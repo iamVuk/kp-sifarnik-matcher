@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+podaci/sifarnik.db
+podaci/odluke.csv
+podaci/sifarnik/aliasi_dodatni.csv
+izvestaji/*
+!izvestaji/.gitkeep

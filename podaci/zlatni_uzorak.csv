@@ -1,0 +1,71 @@
+id,naslov,tacna_marka,tacan_model,tacna_generacija,tacan_motor,napomena
+1,VW Golf 7 1.6 TDI Comfortline NAVI 2014,Volkswagen,Golf,Golf 7,1.6 TDI,
+2,Golf 6 2.0 TDI GTD 2010 DSG,Volkswagen,Golf,Golf 6,2.0 TDI,marka nije napisana
+3,Audi A6 C6 2.7 TDI Quattro S-line,Audi,A6,A6 C6,2.7 TDI,
+4,Opel Astra J Sports Tourer 1.7 CDTI 2012,Opel,Astra,Astra J,1.7 CDTI,
+5,Škoda Octavia RS 2.0 TDI 2015,Škoda,Octavia,Octavia 3,2.0 TDI,
+6,Mercedes-Benz C 200 CDI Avantgarde W204,Mercedes-Benz,C klasa,C klasa W204,C 200 CDI,
+7,BMW 520d F10 xDrive 2013,BMW,Serija 5,Serija 5 F10,520d,
+8,Reno Megane 3 1.5dci 2011,Renault,Megane,Megane 3,1.5 dCi,
+9,Dacia Logan MCV 1.5 dci 2010,Dacia,Logan,Logan 1,1.5 dCi,
+10,FIAT GRANDE PUNTO 1.3 MJET 2009,Fiat,Punto,Punto Grande,1.3 Multijet,
+11,Zastava Yugo Koral 55 2004,Zastava,Yugo,Yugo,,55 znači 1.1 ali to nije u šifarniku
+12,Stojadin 101 1.1 1998,Zastava,101,101,1.1 benzin,žargon bez marke
+13,Ford Fokus 2 1.6 tdci karavan,Ford,Focus,Focus 2,1.6 TDCi,
+14,Toyota Yaris 1.4 D-4D 2007,Toyota,Yaris,Yaris 2,1.4 D-4D,
+15,Kia Sportage 1.7 CRDi 2014,Kia,Sportage,Sportage 3,1.7 CRDi,
+16,Hyundai Tucson 2.0 CRDi 4WD 2016,Hyundai,Tucson,Tucson TL,2.0 CRDi,
+17,Peugeot 307 SW 1.6 HDi 110ks,Peugeot,307,307,1.6 HDi,
+18,Citroen Berlingo 1.6 HDi 2012 teretni,Citroën,Berlingo,Berlingo 2,1.6 HDi,
+19,Nissan Qashqai 1.5 dci 2010 panorama,Nissan,Qashqai,Qashqai J10,1.5 dCi,
+20,Suzuki Swift 1.3 DDiS 2008,Suzuki,Swift,Swift 2,1.3 DDiS,
+21,Honda Civic 2.2 i-CTDi 2007,Honda,Civic,Civic 8,2.2 i-CTDi,
+22,Seat Leon 1.9 TDI 2007 FR,Seat,Leon,Leon 1P,1.9 TDI,
+23,Seat Ibiza 6J 1.2 TSI,Seat,Ibiza,Ibiza 6J,1.2 TSI,
+24,Mazda 6 2.0 CD 2006,Mazda,6,6 GG,2.0 dizel,CD je Mazdina oznaka za dizel - nema je u šifarniku
+25,Golf 4 2.0 TDI 2002,Volkswagen,Golf,Golf 4,,Golf 4 nije imao 2.0 TDI - greška prodavca
+26,Renault Clio 1.5 dci,Renault,Clio,,1.5 dCi,bez godišta generacija ne može da se zna
+27,Lada Niva 1.7 2010,,,,,marka nije u šifarniku
+28,Prodajem gume 205/55 R16 zimske,,,,,nije auto
+29,Tesla Model 3 2021,,,,,nije u šifarniku - ne sme da postane Mazda 3
+30,passat b7 2.0tdi highline 2012,Volkswagen,Passat,Passat B7,2.0 TDI,
+31,pasat karavan 1.9 tdi 2004,Volkswagen,Passat,Passat B5,1.9 TDI,
+32,Audi A4 Avant 2.0 TDI 2008,Audi,A4,,2.0 TDI,2008 je i B7 i B8
+33,A3 Sportback 8P 1.9 TDI,Audi,A3,A3 8P,1.9 TDI,
+34,BMW 330d e46 touring,BMW,Serija 3,Serija 3 E46,330d,
+35,bmw serija 3 2010 2.0 d,BMW,Serija 3,Serija 3 E90,,2.0 dizel može biti 318d ili 320d
+36,Mercedes E 320 CDI 2005 Elegance,Mercedes-Benz,E klasa,E klasa W211,E 320 CDI,
+37,Mercedes A klasa 180 cdi 2010,Mercedes-Benz,A klasa,A klasa W169,A 180 CDI,
+38,Opel Corsa C 1.3 CDTI 2004,Opel,Corsa,Corsa C,1.3 CDTI,
+39,Opel Vectra C 1.9 cdti 2006,Opel,Vectra,Vectra C,1.9 CDTI,
+40,Opel Insignia 2.0 CDTI 2014 Cosmo,Opel,Insignia,Insignia A,2.0 CDTI,
+41,Škoda Fabia 1.2 2005,Škoda,Fabia,Fabia 1,1.2 benzin,
+42,Škoda Superb 2.0 TDI 2015,Škoda,Superb,,2.0 TDI,2015 je i Superb 2 i Superb 3
+43,Renault Kangoo 1.5 dCi 2009 kombi,Renault,Kangoo,Kangoo 2,1.5 dCi,
+44,Dacia Duster 1.5 dCi 4x4 2012,Dacia,Duster,Duster 1,1.5 dCi,
+45,Dacia Sandero Stepway 0.9 TCe 2015,Dacia,Sandero,Sandero 2,0.9 TCe,
+46,Fiat Doblo 1.9 JTD 2005,Fiat,Doblo,Doblo 1,1.9 JTD,
+47,Fiat 500 1.2 2012,Fiat,500,500,1.2 benzin,
+48,Ford Fiesta 1.4 TDCi 2006,Ford,Fiesta,Fiesta Mk6,1.4 TDCi,
+49,Ford Mondeo 2.0 TDCi 2009 karavan,Ford,Mondeo,Mondeo Mk4,2.0 TDCi,
+50,Toyota Corolla 1.4 D-4D 2005,Toyota,Corolla,Corolla E12,1.4 D-4D,
+51,Toyota Auris 1.4 D-4D 2009,Toyota,,,,Auris nedostaje u šifarniku
+52,Hyundai i30 1.6 CRDi 2009,Hyundai,i30,i30 FD,1.6 CRDi,
+53,Kia Ceed 1.6 CRDi 2013 SW,Kia,Ceed,Ceed JD,1.6 CRDi,
+54,Citroen C3 1.4 HDi 2006,Citroën,C3,C3 1,1.4 HDi,
+55,Citroen C4 Picasso 1.6 HDi 2009,Citroën,,,,C4 Picasso je poseban model - nema ga u šifarniku
+56,Nissan Micra 1.2 2008,Nissan,Micra,Micra K12,1.2 benzin,
+57,Suzuki Vitara 1.6 2017,Suzuki,Vitara,Vitara,,1.6 može biti benzin ili DDiS
+58,Honda Civic 1.8 i-VTEC 2008,Honda,Civic,Civic 8,1.8 benzin,
+59,MERCEDES-BENZ E 220 D 2018 AMG LINE,Mercedes-Benz,E klasa,E klasa W213,E 220 d,
+60,prodajem golfa peticu 1.9 tdi 2005,Volkswagen,Golf,Golf 5,1.9 TDI,petica je žargon i za BMW seriju 5
+61,Golf 5 vrata 2015,Volkswagen,Golf,Golf 7,,5 vrata nije Golf 5
+62,Opel Astra 1.6 16v 2007 karavan,Opel,Astra,Astra H,1.6 benzin,
+63,Volkswagen Polo 1.2 2011,Volkswagen,Polo,Polo 6R,,1.2 može biti benzin TSI ili TDI
+64,VW Tiguan 2.0 TDI 4motion 2018,Volkswagen,Tiguan,Tiguan 2,2.0 TDI,
+65,ШКОДА ОКТАВИЈА 1.9 ТДИ 2003,Škoda,Octavia,Octavia 1,1.9 TDI,ćirilica
+66,Peugeot 206 1.4 HDi 2006,Peugeot,206,206,1.4 HDi,
+67,pežo 206 1.4 hdi,Peugeot,206,206,1.4 HDi,pežo nije u šifarniku
+68,Mazda 3 1.6 2008,Mazda,3,3 BK,,1.6 može biti benzin ili dizel
+69,Audi A4 B8 2.0 TFSI quattro,Audi,A4,A4 B8,2.0 TFSI,
+70,Opel Zafira B 1.9 CDTI 7 sedista,Opel,Zafira,Zafira,1.9 CDTI,

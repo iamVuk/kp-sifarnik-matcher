@@ -1,0 +1,401 @@
+﻿id,naslov,tacna_marka,tacan_model,tacna_generacija,tacan_motor,tacno_godiste,prava_generacija,pravi_motor
+1,toyota Corolla E12 1.4 benzin 2006god hitno kuka xenon,Toyota,Corolla,Corolla E12,1.4 benzin,2006,Corolla E12,1.4 benzin
+2,peugot 307 koza zamena moguca 1.6 HDi 2003,Peugeot,307,307,1.6 HDi,2003,307,1.6 HDi
+3,nisan micra 2011. panorama,Nissan,Micra,Micra K13,,2011,Micra K13,1.2 benzin
+4,skoda Fabia 3 top stanje 2016 servisna knjiga,Škoda,Fabia,Fabia 3,,2016,Fabia 3,1.0 TSI
+5,Hyundai i30 ii 1.4 benzin,Hyundai,i30,i30 GD,1.4 benzin,,i30 GD,1.4 benzin
+6,ŠKODA OCTAVIA DPF 2010 SERVISNA KNJIGA,Škoda,Octavia,,,2010,Octavia 2,2.0 TDI
+7,Peugeot 307 2001 198.000km,Peugeot,307,307,,2001,307,2.0 HDi
+8,leon 1 1.9 TDI 2005 touring,Seat,Leon,Leon 1M,1.9 TDI,2005,Leon 1M,1.9 TDI
+9,automatik Zafira zamena moguca top stanje,Opel,Zafira,Zafira,,,Zafira,1.9 CDTI
+10,pezo 308 T7 1.6 VTi 2008,Peugeot,308,308 T7,1.6 VTi,2008,308 T7,1.6 VTi
+11,berlingo 1 2.0hdi god. 1998,Citroën,Berlingo,Berlingo 1,2.0 HDi,1998,Berlingo 1,2.0 HDi
+12,prodajem Insignia A 1.6 2013god karavan,Opel,Insignia,Insignia A,1.6 CDTI,2013,Insignia A,1.6 CDTI
+13,"Škoda Fabia ii navigacija 1,6 tdi navigacija km 210000",Škoda,Fabia,Fabia 2,1.6 TDI,,Fabia 2,1.6 TDI
+14,FIAT DOBLO GARAZIRAN XENON 1.3 MULTIJET 2005 GOD,Fiat,Doblo,Doblo 1,1.3 Multijet,2005,Doblo 1,1.3 Multijet
+15,Hyundai Tucson 4 limuzina,Hyundai,Tucson,Tucson NX4,,,Tucson NX4,1.6 CRDi
+16,opel Zafira 1.6 2008,Opel,Zafira,Zafira,1.6 benzin,2008,Zafira,1.6 benzin
+17,DUSTER 1.5 GOD. 2014,Dacia,Duster,Duster 1,1.5 dCi,2014,Duster 1,1.5 dCi
+18,iiza 1.4 TDI 2003god hecbek,Seat,Ibiza,Ibiza 6L,1.4 TDI,2003,Ibiza 6L,1.4 TDI
+19,Yugo,Zastava,Yugo,Yugo,,,Yugo,1.3 benzin
+20,zastava kec 1972,Zastava,101,101,,1972,101,1.3 benzin
+21,prodajem floridu 1.6 tek uvezen panorama servisna knjiga,Zastava,Florida,Florida,1.6 benzin,,Florida,1.6 benzin
+22,ford Fiesta 1.25 benzin uvoz nemacka 2009god 6 brzina,Ford,Fiesta,Fiesta Mk7,1.25 benzin,2009,Fiesta Mk7,1.25 benzin
+23,витара 1.6 ддис 2020год гаразиран панорама замена могуца авант,Suzuki,Vitara,Vitara,1.6 DDiS,2020,Vitara,1.6 DDiS
+24,BMW X5 2011 panorama reg do 2027 garaziran,BMW,X5,X5 E70,,2011,X5 E70,X5 40d
+25,Octavia 1.6 dpf god. 1999 hitno kuka,Škoda,Octavia,Octavia 1,1.6 benzin,1999,Octavia 1,1.6 benzin
+26,fiat 500 1.2 god. 2024 fiksno extra stanje 185000 km,Fiat,500,500,1.2 benzin,2024,500,1.2 benzin
+27,"TOJOTA COROLLA E15 2,0 D-4D AVANT FIKSNO",Toyota,Corolla,Corolla E15,2.0 D-4D,,Corolla E15,2.0 D-4D
+28,Mazda 3 2.2 god. 2013 6 brzina,Mazda,3,,2.2 dizel,2013,3 BL,2.2 dizel
+29,Suzuki zamena moguca Swift xenon,Suzuki,Swift,,,,Swift 2,1.3 DDiS
+30,pežo 307 2.0 god. 2003,Peugeot,307,307,2.0 HDi,2003,307,2.0 HDi
+31,Tiguan AD1 1.5 TSI 2017,Volkswagen,Tiguan,Tiguan 2,1.5 TSI,2017,Tiguan 2,1.5 TSI
+32,prodajem meganu 2004 god kombi,Renault,Megane,Megane 2,,2004,Megane 2,1.4 benzin
+33,Kia Ceed 2018. odlicno stanje,Kia,Ceed,,,2018,Ceed CD,1.0 T-GDI
+34,i30 dpf 1.6 CRDi,Hyundai,i30,,1.6 CRDi,,i30 GD,1.6 CRDi
+35,Kangoo ii 1.6 benzin 2015 god dpf,Renault,Kangoo,Kangoo 2,1.6 benzin,2015,Kangoo 2,1.6 benzin
+36,dacia Sandero tek uvezen 0.9 benzin god. 2012,Dacia,Sandero,Sandero 2,0.9 TCe,2012,Sandero 2,0.9 TCe
+37,PRVI VLASNIK DUSTER,Dacia,Duster,,,,Duster 1,1.6 benzin
+38,Doblo full oprema 1.9 god. 2000,Fiat,Doblo,Doblo 1,1.9 JTD,2000,Doblo 1,1.9 JTD
+39,prodajem Opel Vectra 1.8 185000 km 2002god prvi vlasnik,Opel,Vectra,,1.8 benzin,2002,Vectra B,1.8 benzin
+40,C klasa c 270 cdi 2001 prvi vlasnik full oprema km 210000,Mercedes-Benz,C klasa,C klasa W203,C 270 CDI,2001,C klasa W203,C 270 CDI
+41,c3 1.4 hecbek 6 brzina,Citroën,C3,,,,C3 1,1.4 HDi
+42,PEUGOT 308,Peugeot,308,,,,308 T7,1.6 HDi
+43,"ceed 1,6 crdi reg do 2027 top stanje",Kia,Ceed,,1.6 CRDi,,Ceed CD,1.6 CRDi
+44,MERCEDES-BENZ E KLASA PANORAMA E 200 2018. AVANT FIKSNO,Mercedes-Benz,E klasa,E klasa W213,E 200,2018,E klasa W213,E 200
+45,Fiat 500 1.3 Multijet,Fiat,500,500,1.3 Multijet,,500,1.3 Multijet
+46,prodajem audi A6 2.7 dizel kuka 2004.,Audi,A6,A6 C6,2.7 TDI,2004,A6 C6,2.7 TDI
+47,rapid 2016. koza odlicno stanje,Škoda,Rapid,Rapid,,2016,Rapid,1.2 TSI
+48,leon km 210000 2.0 dizel,Seat,Leon,,2.0 TDI,,Leon 5F,2.0 TDI
+49,PRODAJEM FORD FIESTA 7 1.25 2015. SERVISNA KNJIGA KOZA,Ford,Fiesta,Fiesta Mk7,1.25 benzin,2015,Fiesta Mk7,1.25 benzin
+50,prodajem Astra H odlicno stanje 2005,Opel,Astra,Astra H,,2005,Astra H,1.3 CDTI
+51,Kia Ceed 1 reg do 2027 1.4 benzin god. 2007 uvoz nemacka prvi vlasnik,Kia,Ceed,Ceed ED,1.4 benzin,2007,Ceed ED,1.4 benzin
+52,serija 3 xenon 320d,BMW,Serija 3,,320d,,Serija 3 G20,320d
+53,"Tiguan prvi vlasnik full oprema 2,0 tdi uvoz nemacka",Volkswagen,Tiguan,,2.0 TDI,,Tiguan 2,2.0 TDI
+54,BMW x5 god. 2014 servisna knjiga,BMW,X5,X5 F15,,2014,X5 F15,X5 40d
+55,Astra 1.6 benzin 2010 xenon panorama top stanje,Opel,Astra,,1.6 benzin,2010,Astra H,1.6 benzin
+56,"AUDI A4 1,8 TFSI TEK UVEZEN 2015",Audi,A4,A4 B8,1.8 TFSI,2015,A4 B8,1.8 TFSI
+57,Nissan automatik Micra god. 2009,Nissan,Micra,Micra K12,,2009,Micra K12,1.4 benzin
+58,Audi A6 full oprema C7 kombi kuka garaziran,Audi,A6,A6 C7,,,A6 C7,2.0 TDI
+59,Audi A3 panorama extra stanje 1.9 TDI,Audi,A3,,1.9 TDI,,A3 8L,1.9 TDI
+60,renault clio full oprema 1.5 dCi 2010god sw,Renault,Clio,Clio 3,1.5 dCi,2010,Clio 3,1.5 dCi
+61,"prodajem pezo 307 2,0 hdi 2008. prvi vlasnik 198.000km",Peugeot,307,307,2.0 HDi,2008,307,2.0 HDi
+62,kia sportidz ii 2.0 benzin limuzina,Kia,Sportage,Sportage 2,2.0 benzin,,Sportage 2,2.0 benzin
+63,Megane 2 2007. kombi,Renault,Megane,Megane 2,,2007,Megane 2,1.4 benzin
+64,opel extra stanje insignia 2.0 CDTI,Opel,Insignia,,2.0 CDTI,,Insignia B,2.0 CDTI
+65,PEUGEOT 206 1.4 BENZIN 2009. GARAZIRAN,Peugeot,206,206,1.4 benzin,2009,206,1.4 benzin
+66,FOLKSVAGN TIGUAN I 1.4TSI ZAMENA MOGUCA FULL OPREMA 2016GOD FULL OPREMA,Volkswagen,Tiguan,Tiguan 1,1.4 TSI,2016,Tiguan 1,1.4 TSI
+67,prodajem mb c klasa servisna knjiga C 200 2011,Mercedes-Benz,C klasa,C klasa W204,C 200,2011,C klasa W204,C 200
+68,dacija Sandero zamena moguca 1.0tce 6 brzina god. 2022,Dacia,Sandero,Sandero 3,1.0 TCe,2022,Sandero 3,1.0 TCe
+69,Škoda Fabia extra stanje 1.2 benzin 2007god 185000 km panorama,Škoda,Fabia,,,2007,Fabia 1,1.2 benzin
+70,tojota Corolla E21 2.0 hibrid 2023. limuzina 185000 km koza,Toyota,Corolla,Corolla E21,2.0 hibrid,2023,Corolla E21,2.0 hibrid
+71,prodajem Volkswagen polu 1.6 dizel uvoz nemacka 2012 god touring,Volkswagen,Polo,Polo 6R,1.6 TDI,2012,Polo 6R,1.6 TDI
+72,pezo 207 1.4,Peugeot,207,207,,,207,1.4 benzin
+73,Škoda Octavia top stanje 3 1.6 dizel 198.000km,Škoda,Octavia,Octavia 3,1.6 TDI,,Octavia 3,1.6 TDI
+74,Škoda Superb garaziran 1.6 dizel 2015. odlicno stanje,Škoda,Superb,,1.6 TDI,2015,Superb 2,1.6 TDI
+75,Seat ibiza 1.0 benzin,Seat,Ibiza,,,,Ibiza 6F,1.0 benzin
+76,prodajem Peugeot 308 ii 1.6 BlueHDi 2019.,Peugeot,308,308 T9,1.6 BlueHDi,2019,308 T9,1.6 BlueHDi
+77,Opel zamena moguca Vectra,Opel,Vectra,,,,Vectra C,1.8 benzin
+78,prodajem opell corsa 2014god limuzina,Opel,Corsa,,,2014,Corsa E,1.2 benzin
+79,fiat Panda iii 1.2 benzin 2020 god hitno,Fiat,Panda,Panda 3,1.2 benzin,2020,Panda 3,1.2 benzin
+80,Peugeot 207 1.4 god. 2014,Peugeot,207,207,,2014,207,1.4 benzin
+81,BMW SERIJA 3 320D AUTOMATIK ODLICNO STANJE 1999 GOD TOP STANJE,BMW,Serija 3,Serija 3 E46,320d,1999,Serija 3 E46,320d
+82,Seat top stanje ibiza 1.2 benzin,Seat,Ibiza,,,,Ibiza 6J,1.2 benzin
+83,Megane 2015,Renault,Megane,Megane 3,,2015,Megane 3,1.5 dCi
+84,Škoda Superb top stanje 1.6 TDI,Škoda,Superb,,1.6 TDI,,Superb 3,1.6 TDI
+85,Astra 2019 garaziran xenon uvoz nemacka,Opel,Astra,Astra K,,2019,Astra K,1.4 Turbo
+86,RENAULT MEGANE 3 1.5DCI 2009. AUTOMATIK NAVIGACIJA NAVIGACIJA,Renault,Megane,Megane 3,1.5 dCi,2009,Megane 3,1.5 dCi
+87,prodajem Mazda 6 2003. extra stanje prvi vlasnik,Mazda,6,6 GG,,2003,6 GG,2.0 benzin
+88,TOYOTA COROLA 2005 AVANT KM 210000 DPF XENON,Toyota,Corolla,Corolla E12,,2005,Corolla E12,1.4 D-4D
+89,Mercedes-Benz E klasa prvi vlasnik extra stanje e200 2023,Mercedes-Benz,E klasa,E klasa W213,E 200,2023,E klasa W213,E 200
+90,RENAULT CLIO 4 HITNO 1.2 BENZIN XENON 2016GOD,Renault,Clio,Clio 4,1.2 benzin,2016,Clio 4,1.2 benzin
+91,i30 1.4 benzin reg do 2027 prvi vlasnik full oprema,Hyundai,i30,,1.4 benzin,,i30 PD,1.4 benzin
+92,CITROËN C3 I 1.4 BENZIN 2004,Citroën,C3,C3 1,1.4 benzin,2004,C3 1,1.4 benzin
+93,Volkswagen Tiguan AD1 2.0tdi 2022.,Volkswagen,Tiguan,Tiguan 2,2.0 TDI,2022,Tiguan 2,2.0 TDI
+94,PRODAJEM AUDI ZAMENA MOGUCA A6 C6,Audi,A6,A6 C6,,,A6 C6,3.0 TDI
+95,Fiat Panda 1.2 benzin 2011. uvoz nemacka,Fiat,Panda,,1.2 benzin,2011,Panda 2,1.2 benzin
+96,prodajem fiat punto 1.3multijet 2005. koza automatik,Fiat,Punto,,1.3 Multijet,2005,Punto Grande,1.3 Multijet
+97,Passat xenon 6 brzina 1.4tsi,Volkswagen,Passat,,1.4 TSI,,Passat B7,1.4 TSI
+98,LOGAN III AUTOMATIK 1.0 TCE 6 BRZINA GOD. 2021,Dacia,Logan,Logan 3,1.0 TCe,2021,Logan 3,1.0 TCe
+99,audi A3 2.0 2019.,Audi,A3,A3 8V,2.0 TDI,2019,A3 8V,2.0 TDI
+100,C klasa c200 cdi dpf 2011god,Mercedes-Benz,C klasa,C klasa W204,C 200 CDI,2011,C klasa W204,C 200 CDI
+101,X5 2006 GOD KOMBI,BMW,X5,,,2006,X5 E53,X5 3.0i
+102,Suzuki swift god. 2020,Suzuki,Swift,Swift 4,,2020,Swift 4,1.2 benzin
+103,BMW x5 god. 2002,BMW,X5,X5 E53,,2002,X5 E53,X5 3.0d
+104,Honda sivik 1.4,Honda,Civic,,1.4 benzin,,Civic 9,1.4 benzin
+105,"LOGAN 1,5 DCI REG DO 2027 PANORAMA GOD. 2016",Dacia,Logan,Logan 2,1.5 dCi,2016,Logan 2,1.5 dCi
+106,"Opel Zafira 1,7 cdti 2008.",Opel,Zafira,Zafira,1.7 CDTI,2008,Zafira,1.7 CDTI
+107,Fabia 2 1.9tdi dpf km 210000 panorama,Škoda,Fabia,Fabia 2,1.9 TDI,,Fabia 2,1.9 TDI
+108,prodajem Nissan qashqai 198.000km 2.0 dCi 2013 km 210000 full oprema,Nissan,Qashqai,Qashqai J10,2.0 dCi,2013,Qashqai J10,2.0 dCi
+109,Citroën c3 3 1.2 PureTech 2024,Citroën,C3,C3 3,1.2 PureTech,2024,C3 3,1.2 PureTech
+110,Honda sivik ix 1.4 2013god variant,Honda,Civic,Civic 9,1.4 benzin,2013,Civic 9,1.4 benzin
+111,фиат цинqуеценто 6 брзина 1.3мултијет год. 2014,Fiat,500,500,1.3 Multijet,2014,500,1.3 Multijet
+112,hundai Tucson tl 2.0 CRDi 2015 sw,Hyundai,Tucson,Tucson TL,2.0 CRDi,2015,Tucson TL,2.0 CRDi
+113,mercedes benz E klasa e 220 d 2019god panorama,Mercedes-Benz,E klasa,E klasa W213,E 220 d,2019,E klasa W213,E 220 d
+114,kia Sportage V god. 2022,Kia,Sportage,Sportage 5,,2022,Sportage 5,1.6 CRDi
+115,A klasa W177 km 210000 servisna knjiga A 180 d 2025god,Mercedes-Benz,A klasa,A klasa W177,A 180 d,2025,A klasa W177,A 180 d
+116,A3 8P 1.6 uvoz nemacka 2010god,Audi,A3,A3 8P,1.6 benzin,2010,A3 8P,1.6 benzin
+117,Opel Insignia B 1.6 CDTI alu felne 2018god,Opel,Insignia,Insignia B,1.6 CDTI,2018,Insignia B,1.6 CDTI
+118,"Dacia Logan 1,0 tce 2023",Dacia,Logan,Logan 3,1.0 TCe,2023,Logan 3,1.0 TCe
+119,LEON 1.6 KOZA HITNO 2000GOD HITNO,Seat,Leon,Leon 1M,1.6 benzin,2000,Leon 1M,1.6 benzin
+120,Dacia Logan 2 1.5 dCi 2016. reg do 2027,Dacia,Logan,Logan 2,1.5 dCi,2016,Logan 2,1.5 dCi
+121,prodajem focusa 1.6 benzin kuka 198.000km xenon god. 2008,Ford,Focus,Focus 2,1.6 benzin,2008,Focus 2,1.6 benzin
+122,Micra 1.2 reg do 2027 xenon extra stanje 2010 god,Nissan,Micra,,1.2 benzin,2010,Micra K13,1.2 benzin
+123,Swift god. 2023,Suzuki,Swift,Swift 4,,2023,Swift 4,1.0 Boosterjet
+124,"MONDEO AUTOMATIK 1,8 TDCI 2007",Ford,Mondeo,Mondeo Mk4,1.8 TDCi,2007,Mondeo Mk4,1.8 TDCi
+125,PRODAJEM SERIJA 5 E61 525D 2005 GOD 198.000KM TEK UVEZEN,BMW,Serija 5,Serija 5 E60,525d,2005,Serija 5 E60,525d
+126,Clio odlicno stanje 1.5 2003god,Renault,Clio,Clio 2,1.5 dCi,2003,Clio 2,1.5 dCi
+127,skoda Octavia 1.6 benzin 2002 zamena moguca,Škoda,Octavia,Octavia 1,1.6 benzin,2002,Octavia 1,1.6 benzin
+128,PRODAJEM MERCEDES BENZ A KLASA W176 UVOZ NEMACKA A 200,Mercedes-Benz,A klasa,A klasa W176,A 200,,A klasa W176,A 200
+129,Focus 2.0 TDCi god. 2006,Ford,Focus,Focus 2,2.0 TDCi,2006,Focus 2,2.0 TDCi
+130,Hyundai Tucson 2010 koza,Hyundai,Tucson,Tucson 1,,2010,Tucson 1,2.0 CRDi
+131,Opel Insignia 2.0 dizel 185000 km 2013 198.000km,Opel,Insignia,Insignia A,2.0 CDTI,2013,Insignia A,2.0 CDTI
+132,Kia Ceed iii 1.6 CRDi 2026 god tek uvezen,Kia,Ceed,Ceed CD,1.6 CRDi,2026,Ceed CD,1.6 CRDi
+133,E klasa e 270 cdi 2002 god fiksno,Mercedes-Benz,E klasa,E klasa W211,E 270 CDI,2002,E klasa W211,E 270 CDI
+134,PEUGEOT NAVIGACIJA XENON 206 DPF GOD. 2008,Peugeot,206,206,,2008,206,1.4 benzin
+135,"Nissan Qashqai 1,3 dig-t 2023. extra stanje",Nissan,Qashqai,Qashqai J12,1.3 DIG-T,2023,Qashqai J12,1.3 DIG-T
+136,prodajem mercedes benz C klasa W203 koza km 210000 odlicno stanje C 200 2005god,Mercedes-Benz,C klasa,C klasa W203,C 200,2005,C klasa W203,C 200
+137,toyota jaris koza 1.3 benzin 2005 god,Toyota,Yaris,Yaris 2,1.3 benzin,2005,Yaris 2,1.3 benzin
+138,ford Focus 4 2019 god,Ford,Focus,Focus 4,,2019,Focus 4,1.5 TDCi
+139,Florida 1.6 1991 god,Zastava,Florida,Florida,1.6 benzin,1991,Florida,1.6 benzin
+140,ford Focus 2.0 TDCi,Ford,Focus,,2.0 TDCi,,Focus 3,2.0 TDCi
+141,zafira 1.6 benzin automatik 185000 km 2007 servisna knjiga,Opel,Zafira,Zafira,1.6 benzin,2007,Zafira,1.6 benzin
+142,Mazda 6 servisna knjiga god. 2023,Mazda,6,6 GJ,,2023,6 GJ,2.0 benzin
+143,prodajem focus top stanje 2 extra stanje reg do 2027 2.0 TDCi,Ford,Focus,Focus 2,2.0 TDCi,,Focus 2,2.0 TDCi
+144,Renault megane 4 1.5 dCi god. 2018 variant,Renault,Megane,Megane 4,1.5 dCi,2018,Megane 4,1.5 dCi
+145,опел зафира 1.6 хецбек,Opel,Zafira,Zafira,1.6 benzin,,Zafira,1.6 benzin
+146,prodajem i30 I 1.6 benzin limuzina fiksno zamena moguca,Hyundai,i30,i30 FD,1.6 benzin,,i30 FD,1.6 benzin
+147,series 5 6 brzina prvi vlasnik 2003.,BMW,Serija 5,,,2003,Serija 5 E39,520i
+148,Zastava Yugo avant panorama,Zastava,Yugo,Yugo,,,Yugo,1.3 benzin
+149,seat ibiza 1.2 2006god,Seat,Ibiza,Ibiza 6L,1.2 benzin,2006,Ibiza 6L,1.2 benzin
+150,Fiat punto 1.2 benzin karavan 6 brzina,Fiat,Punto,,1.2 benzin,,Punto 2,1.2 benzin
+151,prodajem volkswagon Golf god. 2004,Volkswagen,Golf,Golf 5,,2004,Golf 5,1.4 benzin
+152,tojota Corolla 2.0 D-4D 2004,Toyota,Corolla,Corolla E12,2.0 D-4D,2004,Corolla E12,2.0 D-4D
+153,Renault kangu 1.2 1997,Renault,Kangoo,Kangoo 1,1.2 benzin,1997,Kangoo 1,1.2 benzin
+154,polo 6R 1.2 km 210000,Volkswagen,Polo,Polo 6R,,,Polo 6R,1.2 benzin
+155,дациа логан 198.000км фиксно тек увезен год. 2021,Dacia,Logan,Logan 3,,2021,Logan 3,1.0 benzin
+156,"oktavija 1,2 tsi god. 2012 karavan odlicno stanje",Škoda,Octavia,Octavia 3,1.2 TSI,2012,Octavia 3,1.2 TSI
+157,mercedes e klasa e350 cdi god. 2014 variant,Mercedes-Benz,E klasa,E klasa W212,E 350 CDI,2014,E klasa W212,E 350 CDI
+158,Mazda 6 1.8 2003 god full oprema,Mazda,6,6 GG,1.8 benzin,2003,6 GG,1.8 benzin
+159,prodajem Škoda Superb hitno 2 2.0 dizel 2015,Škoda,Superb,Superb 2,2.0 TDI,2015,Superb 2,2.0 TDI
+160,prodajem i30 1.4 god. 2012 fiksno,Hyundai,i30,,1.4 benzin,2012,i30 GD,1.4 benzin
+161,Superb iii 2022,Škoda,Superb,Superb 3,,2022,Superb 3,1.6 TDI
+162,Zastava 101 1.1 god. 1995,Zastava,101,101,1.1 benzin,1995,101,1.1 benzin
+163,prodajem Suzuki swift extra stanje 2017 god,Suzuki,Swift,,,2017,Swift 3,1.2 benzin
+164,ZASTAVA KM 210000 101 1.1,Zastava,101,101,1.1 benzin,,101,1.1 benzin
+165,folcvagen tiguan 1.4 TSI reg do 2027 automatik 2007 god,Volkswagen,Tiguan,Tiguan 1,1.4 TSI,2007,Tiguan 1,1.4 TSI
+166,opel zamena moguca insignija 6 brzina 1.6,Opel,Insignia,,1.6 CDTI,,Insignia B,1.6 CDTI
+167,"prodajem logana 1,5 dci god. 2010 limuzina",Dacia,Logan,Logan 1,1.5 dCi,2010,Logan 1,1.5 dCi
+168,toyota Corolla E12 koza 1.4,Toyota,Corolla,Corolla E12,,,Corolla E12,1.4 D-4D
+169,Zastava Yugo 1.1 benzin 1994,Zastava,Yugo,Yugo,1.1 benzin,1994,Yugo,1.1 benzin
+170,SWIFT 3 2016GOD ALU FELNE KUKA PRVI VLASNIK,Suzuki,Swift,Swift 3,,2016,Swift 3,1.2 benzin
+171,Peugeot 206 1.4 reg do 2027 1998 zamena moguca tek uvezen,Peugeot,206,206,,1998,206,1.4 benzin
+172,prodajem BMW Serija 3 reg do 2027 E46 330d koza dpf 2006 god,BMW,Serija 3,Serija 3 E46,330d,2006,Serija 3 E46,330d
+173,Mazda 3 tek uvezen bl 2.2 extra stanje,Mazda,3,3 BL,2.2 dizel,,3 BL,2.2 dizel
+174,Audi A3 2003 alu felne avant hitno,Audi,A3,,,2003,A3 8P,1.4 TFSI
+175,fiat 500 top stanje,Fiat,500,500,,,500,1.2 benzin
+176,prodajem Volkswagen Polo 4 km 210000 sw,Volkswagen,Polo,Polo 9N,,,Polo 9N,1.4 TDI
+177,Qashqai I 1.6 benzin uvoz nemacka,Nissan,Qashqai,Qashqai J10,1.6 benzin,,Qashqai J10,1.6 benzin
+178,Škoda Fabia alu felne 1.4 TDI 185000 km 2007 top stanje,Škoda,Fabia,,1.4 TDI,2007,Fabia 1,1.4 TDI
+179,"Audi A6 C7 3,0 tdi god. 2018 kombi",Audi,A6,A6 C7,3.0 TDI,2018,A6 C7,3.0 TDI
+180,serija 5 G30 520d 2023. alu felne 185000 km zamena moguca,BMW,Serija 5,Serija 5 G30,520d,2023,Serija 5 G30,520d
+181,kia Ceed 1.6 CRDi 2024. automatik,Kia,Ceed,Ceed CD,1.6 CRDi,2024,Ceed CD,1.6 CRDi
+182,"rapid 1,2 tsi zamena moguca",Škoda,Rapid,Rapid,1.2 TSI,,Rapid,1.2 TSI
+183,Focus ii,Ford,Focus,Focus 2,,,Focus 2,1.6 TDCi
+184,duster 1.5 2019god,Dacia,Duster,Duster 2,1.5 dCi,2019,Duster 2,1.5 dCi
+185,Fiesta MK8 odlicno stanje automatik 2020 god,Ford,Fiesta,Fiesta Mk8,,2020,Fiesta Mk8,1.0 EcoBoost
+186,A klasa a180d,Mercedes-Benz,A klasa,,A 180 d,,A klasa W177,A 180 d
+187,PEZO 206 AUTOMATIK 2004 PRVI VLASNIK KUKA,Peugeot,206,206,,2004,206,2.0 HDi
+188,Kangoo 1.6 dpf,Renault,Kangoo,,1.6 benzin,,Kangoo 2,1.6 benzin
+189,PRODAJEM SUZUKI VITARA PANORAMA GARAZIRAN 1.6 2018.,Suzuki,Vitara,Vitara,,2018,Vitara,1.6 benzin
+190,mazda 3 1.6 2008.,Mazda,3,3 BK,,2008,3 BK,1.6 benzin
+191,"Mondeo MK5 1,5 ecoboost",Ford,Mondeo,Mondeo Mk5,1.5 EcoBoost,,Mondeo Mk5,1.5 EcoBoost
+192,fbia 1.9 TDI 2002god limuzina kuka,Škoda,Fabia,Fabia 1,1.9 TDI,2002,Fabia 1,1.9 TDI
+193,series 3 318d,BMW,Serija 3,,318d,,Serija 3 G20,318d
+194,Fabia 2 1.4 top stanje god. 2014,Škoda,Fabia,Fabia 2,,2014,Fabia 2,1.4 TDI
+195,prodajem Opel zafiru fiksno 1.6 benzin 2006 god,Opel,Zafira,Zafira,1.6 benzin,2006,Zafira,1.6 benzin
+196,i30 fiksno km 210000 1.4 6 brzina,Hyundai,i30,,1.4 benzin,,i30 GD,1.4 benzin
+197,Renault Kangoo 1.5dci 2006. reg do 2027 kombi zamena moguca,Renault,Kangoo,Kangoo 1,1.5 dCi,2006,Kangoo 1,1.5 dCi
+198,продајем пеугот 308 и топ стање 198.000км 1.6 дизел сервисна књига,Peugeot,308,308 T7,1.6 HDi,,308 T7,1.6 HDi
+199,A4 B8 2.0 dizel full oprema koza automatik 2015.,Audi,A4,A4 B8,2.0 TDI,2015,A4 B8,2.0 TDI
+200,Florida 1.4 avant,Zastava,Florida,Florida,1.4 benzin,,Florida,1.4 benzin
+201,festa tek uvezen 6 brzina panorama 6,Ford,Fiesta,Fiesta Mk6,,,Fiesta Mk6,1.4 benzin
+202,punto grande 1.4 navigacija servisna knjiga 6 brzina,Fiat,Punto,Punto Grande,1.4 benzin,,Punto Grande,1.4 benzin
+203,Ceed 1.6 CRDi god. 2013 fiksno fiksno 6 brzina,Kia,Ceed,Ceed JD,1.6 CRDi,2013,Ceed JD,1.6 CRDi
+204,Passat uvoz nemacka B8 tek uvezen 2.0 TDI,Volkswagen,Passat,Passat B8,2.0 TDI,,Passat B8,2.0 TDI
+205,Fiat padna 2011god sw,Fiat,Panda,,,2011,Panda 2,1.3 Multijet
+206,Qashqai 1.2 DIG-T 2018 god full oprema tek uvezen alu felne,Nissan,Qashqai,Qashqai J11,1.2 DIG-T,2018,Qashqai J11,1.2 DIG-T
+207,Ford Fiesta 1.25 2013god,Ford,Fiesta,Fiesta Mk7,1.25 benzin,2013,Fiesta Mk7,1.25 benzin
+208,A4 B6 tek uvezen 2.5 TDI 2000. km 210000,Audi,A4,A4 B6,2.5 TDI,2000,A4 B6,2.5 TDI
+209,Swift iv prvi vlasnik km 210000 1.2 benzin,Suzuki,Swift,Swift 4,1.2 benzin,,Swift 4,1.2 benzin
+210,PUNTO 6 BRZINA 1.2 TOP STANJE ODLICNO STANJE,Fiat,Punto,,1.2 benzin,,Punto 2,1.2 benzin
+211,дација сандеро топ стање дпф ии 1.2 бензин год. 2013,Dacia,Sandero,Sandero 2,1.2 benzin,2013,Sandero 2,1.2 benzin
+212,mazda 6 2.0 2006 god,Mazda,6,6 GG,,2006,6 GG,2.0 benzin
+213,mazda 6 2.2 dizel 2022god,Mazda,6,6 GJ,2.2 dizel,2022,6 GJ,2.2 dizel
+214,prodajem Suzuki swifta top stanje 1.0 Boosterjet reg do 2027,Suzuki,Swift,,1.0 Boosterjet,,Swift 4,1.0 Boosterjet
+215,opel Insignia A 2.0cdti 2017.,Opel,Insignia,Insignia A,2.0 CDTI,2017,Insignia A,2.0 CDTI
+216,Mercedes-Benz e klase e200 2009. tek uvezen,Mercedes-Benz,E klasa,,E 200,2009,E klasa W212,E 200
+217,mazda 3 2013god,Mazda,3,,,2013,3 BL,2.0 benzin
+218,prodajem Fiat doblo 2 1.6 dizel,Fiat,Doblo,Doblo 2,1.6 Multijet,,Doblo 2,1.6 Multijet
+219,FABIA 1 FULL OPREMA 1.4 BENZIN,Škoda,Fabia,Fabia 1,1.4 benzin,,Fabia 1,1.4 benzin
+220,i30 198.000km 1.4 benzin 198.000km zamena moguca god. 2017,Hyundai,i30,,1.4 benzin,2017,i30 GD,1.4 benzin
+221,renault Clio km 210000 5 1.5 dizel 2019 god,Renault,Clio,Clio 5,1.5 dCi,2019,Clio 5,1.5 dCi
+222,prodajem ford fiseta MK6 1.4tdci 185000 km reg do 2027 panorama,Ford,Fiesta,Fiesta Mk6,1.4 TDCi,,Fiesta Mk6,1.4 TDCi
+223,CITROEN C4 TEK UVEZEN I 2010,Citroën,C4,C4 1,,2010,C4 1,1.6 benzin
+224,fiat 500 dpf 1.2 2026 god 198.000km,Fiat,500,500,1.2 benzin,2026,500,1.2 benzin
+225,Sportage 1.6 T-GDI god. 2024,Kia,Sportage,Sportage 5,1.6 T-GDI,2024,Sportage 5,1.6 T-GDI
+226,Peugeot 207 1.6 VTi,Peugeot,207,207,1.6 VTi,,207,1.6 VTi
+227,trojka 320i dpf 2017. zamena moguca,BMW,Serija 3,Serija 3 F30,320i,2017,Serija 3 F30,320i
+228,TUCSON 1 2.0 2007 FIKSNO,Hyundai,Tucson,Tucson 1,,2007,Tucson 1,2.0 benzin
+229,тројка 330д фулл опрема гаразиран 2006 први власник,BMW,Serija 3,,330d,2006,Serija 3 E90,330d
+230,a6 C5 1.9 dizel 1998 uvoz nemacka kuka xenon,Audi,A6,A6 C5,1.9 TDI,1998,A6 C5,1.9 TDI
+231,Honda Civic zamena moguca dpf ix km 210000,Honda,Civic,Civic 9,,,Civic 9,1.4 benzin
+232,kia Ceed 2018.,Kia,Ceed,,,2018,Ceed JD,1.6 CRDi
+233,BMW X5 3.0 i,BMW,X5,,X5 3.0i,,X5 E53,X5 3.0i
+234,prodajem Rapid 1.6 km 210000,Škoda,Rapid,Rapid,1.6 TDI,,Rapid,1.6 TDI
+235,fokus MK3 2013god variant dpf,Ford,Focus,Focus 3,,2013,Focus 3,1.5 TDCi
+236,prodajem Kia sportagu 1.6 CRDi 2026god,Kia,Sportage,Sportage 5,1.6 CRDi,2026,Sportage 5,1.6 CRDi
+237,kia sportage 1.7 2019 god,Kia,Sportage,Sportage 4,1.7 CRDi,2019,Sportage 4,1.7 CRDi
+238,"SUZUKI SWIFT IV 1,0 BOOSTERJET UVOZ NEMACKA 2024.",Suzuki,Swift,Swift 4,1.0 Boosterjet,2024,Swift 4,1.0 Boosterjet
+239,prodajem Opel Vectra top stanje 2.2 dizel,Opel,Vectra,,2.2 DTI,,Vectra C,2.2 DTI
+240,"prodajem corollu E15 2,0 d-4d god. 2012 xenon",Toyota,Corolla,Corolla E15,2.0 D-4D,2012,Corolla E15,2.0 D-4D
+241,FABIA 1 1.2 BENZIN,Škoda,Fabia,Fabia 1,1.2 benzin,,Fabia 1,1.2 benzin
+242,PEUGEOT 206 1.1 BENZIN,Peugeot,206,206,1.1 benzin,,206,1.1 benzin
+243,Mazda mazda 3,Mazda,3,,,,3 BK,1.6 benzin
+244,Superb 3 2.0tdi 2023. km 210000 hecbek,Škoda,Superb,Superb 3,2.0 TDI,2023,Superb 3,2.0 TDI
+245,BERLINGO ALU FELNE II 1.6 HDI,Citroën,Berlingo,Berlingo 2,1.6 HDi,,Berlingo 2,1.6 HDi
+246,"COROLLA E12 SERVISNA KNJIGA 1,4 D-4D 2003.",Toyota,Corolla,Corolla E12,1.4 D-4D,2003,Corolla E12,1.4 D-4D
+247,prodajem folksvagen tiguana 1 1.4 benzin,Volkswagen,Tiguan,Tiguan 1,1.4 TSI,,Tiguan 1,1.4 TSI
+248,Škoda Octavia 1 1.9 dizel god. 2008,Škoda,Octavia,Octavia 1,1.9 TDI,2008,Octavia 1,1.9 TDI
+249,"Insignia A 1,6 cdti 2014",Opel,Insignia,Insignia A,1.6 CDTI,2014,Insignia A,1.6 CDTI
+250,Peugeot 307 1.4 god. 2003,Peugeot,307,307,1.4 benzin,2003,307,1.4 benzin
+251,prodajem fabia 1.2 benzin 6 brzina,Škoda,Fabia,,,,Fabia 2,1.2 benzin
+252,Renault Clio reg do 2027 185000 km iii 1.4 benzin,Renault,Clio,Clio 3,1.4 benzin,,Clio 3,1.4 benzin
+253,renault Megane 3 garaziran 1.6 benzin servisna knjiga 2016god,Renault,Megane,Megane 3,1.6 benzin,2016,Megane 3,1.6 benzin
+254,prodajem opell Insignia hitno top stanje 1.4 benzin 2010. reg do 2027,Opel,Insignia,Insignia A,1.4 Turbo,2010,Insignia A,1.4 Turbo
+255,MEGANE 4 2022 GOD,Renault,Megane,Megane 4,,2022,Megane 4,1.5 dCi
+256,Audi A4 extra stanje automatik 2.0 dizel fiksno,Audi,A4,,2.0 TDI,,A4 B9,2.0 TDI
+257,"Fiat punto 1,3 multijet",Fiat,Punto,,1.3 Multijet,,Punto Grande,1.3 Multijet
+258,сеат ибиза 1.6 2021.,Seat,Ibiza,Ibiza 6F,1.6 TDI,2021,Ibiza 6F,1.6 TDI
+259,Zastava Florida 1.4 god. 1991,Zastava,Florida,Florida,1.4 benzin,1991,Florida,1.4 benzin
+260,Yugo 1.1 benzin,Zastava,Yugo,Yugo,1.1 benzin,,Yugo,1.1 benzin
+261,A klasa servisna knjiga full oprema 198.000km,Mercedes-Benz,A klasa,,,,A klasa W176,A 180 CDI
+262,punto ii koza zamena moguca 1.2 benzin 1999 alu felne,Fiat,Punto,Punto 2,1.2 benzin,1999,Punto 2,1.2 benzin
+263,Opel Zafira tek uvezen 1.7 CDTI god. 2013 fiksno,Opel,Zafira,Zafira,1.7 CDTI,2013,Zafira,1.7 CDTI
+264,Clio tek uvezen 2 garaziran 2000. full oprema,Renault,Clio,Clio 2,,2000,Clio 2,1.4 benzin
+265,FLRIDA AUTOMATIK 1.4 BENZIN PANORAMA,Zastava,Florida,Florida,1.4 benzin,,Florida,1.4 benzin
+266,ford fiesa 2019 avant,Ford,Fiesta,Fiesta Mk8,,2019,Fiesta Mk8,1.0 EcoBoost
+267,prodajem Sandero hitno 1.4 benzin panorama uvoz nemacka 2011.,Dacia,Sandero,Sandero 1,1.4 benzin,2011,Sandero 1,1.4 benzin
+268,Fiat punto evo fiksno 2015 garaziran,Fiat,Punto,Punto Grande,,2015,Punto Grande,1.2 benzin
+269,mercedes benz servisna knjiga koza c class 2016 god,Mercedes-Benz,C klasa,C klasa W205,,2016,C klasa W205,C 220 d
+270,SUPERB 2015.,Škoda,Superb,,,2015,Superb 3,1.5 TSI
+271,skoda Superb 1.6 dizel god. 2011,Škoda,Superb,Superb 2,1.6 TDI,2011,Superb 2,1.6 TDI
+272,prodajem peugeot 207 kuka 2012god,Peugeot,207,207,,2012,207,1.4 HDi
+273,Ford Mondeo 2.0 TDCi 2019,Ford,Mondeo,Mondeo Mk5,2.0 TDCi,2019,Mondeo Mk5,2.0 TDCi
+274,Dacia duster 1.5dci god. 2010 limuzina,Dacia,Duster,Duster 1,1.5 dCi,2010,Duster 1,1.5 dCi
+275,"kia Sportage tek uvezen 1,7 crdi tek uvezen top stanje",Kia,Sportage,,1.7 CRDi,,Sportage 3,1.7 CRDi
+276,Renault kango 1 1.4 top stanje 2005.,Renault,Kangoo,Kangoo 1,1.4 benzin,2005,Kangoo 1,1.4 benzin
+277,prodajem Škoda Rapid 1.6tdi 2012,Škoda,Rapid,Rapid,1.6 TDI,2012,Rapid,1.6 TDI
+278,tojota Yaris 1.0 god. 2020,Toyota,Yaris,,1.0 benzin,2020,Yaris 4,1.0 benzin
+279,KIA SPORTAGE 3 TOURING,Kia,Sportage,Sportage 3,,,Sportage 3,1.7 CRDi
+280,"prodajem nissan Qashqai garaziran 1,5 dci",Nissan,Qashqai,,1.5 dCi,,Qashqai J11,1.5 dCi
+281,prodajem Ford Focus 1.0 EcoBoost 2018,Ford,Focus,,1.0 EcoBoost,2018,Focus 3,1.0 EcoBoost
+282,prodajem Peugeot 207 tek uvezen 1.4 HDi servisna knjiga,Peugeot,207,207,1.4 HDi,,207,1.4 HDi
+283,дација логан фиксно 1.0,Dacia,Logan,,,,Logan 3,1.0 benzin
+284,Fiat 500 servisna knjiga 1.3 hecbek,Fiat,500,500,1.3 Multijet,,500,1.3 Multijet
+285,Mazda mazda 3 198.000km bk 2.0 dizel,Mazda,3,3 BK,2.0 dizel,,3 BK,2.0 dizel
+286,PRODAJEM ZASTAVA JUGO 1.1 6 BRZINA 1982 ODLICNO STANJE,Zastava,Yugo,Yugo,1.1 benzin,1982,Yugo,1.1 benzin
+287,Kangoo 1.2 benzin servisna knjiga navigacija 2001. alu felne sw,Renault,Kangoo,Kangoo 1,1.2 benzin,2001,Kangoo 1,1.2 benzin
+288,HYUNDAI TUCSON I 2.0 CRDI 2005.,Hyundai,Tucson,Tucson 1,2.0 CRDi,2005,Tucson 1,2.0 CRDi
+289,Citroën automatik C4 2007god,Citroën,C4,C4 1,,2007,C4 1,1.4 benzin
+290,prodajem korsu 2020 god extra stanje sw,Opel,Corsa,Corsa F,,2020,Corsa F,1.2 benzin
+291,Zastava Yugo 1995 god tek uvezen,Zastava,Yugo,Yugo,,1995,Yugo,1.3 benzin
+292,zastava Yugo 1.3 god. 1992 automatik,Zastava,Yugo,Yugo,1.3 benzin,1992,Yugo,1.3 benzin
+293,opel astra navigacija xenon 1.0 benzin full oprema,Opel,Astra,,1.0 benzin,,Astra K,1.0 benzin
+294,PRODAJEM VOLKSWAGEN XENON GOLF GOD. 2006,Volkswagen,Golf,Golf 5,,2006,Golf 5,1.6 benzin
+295,prodajem Fiat Punto evo 2018god zamena moguca,Fiat,Punto,Punto Grande,,2018,Punto Grande,1.2 benzin
+296,prodajem Audi a3 2.0 TDI odlicno stanje 2005 touring 185000 km odlicno stanje,Audi,A3,A3 8P,2.0 TDI,2005,A3 8P,2.0 TDI
+297,Honda Civic full oprema 1.8 2014god uvoz nemacka,Honda,Civic,Civic 9,1.8 benzin,2014,Civic 9,1.8 benzin
+298,"Opel vketra 2,2 dti 2002god full oprema",Opel,Vectra,Vectra C,2.2 DTI,2002,Vectra C,2.2 DTI
+299,volkswagon golf panorama xenon 1.5 benzin 2019,Volkswagen,Golf,,1.5 TSI,2019,Golf 7,1.5 TSI
+300,Toyota jaris ii 1.3 benzin km 210000 alu felne 2008god uvoz nemacka,Toyota,Yaris,Yaris 2,1.3 benzin,2008,Yaris 2,1.3 benzin
+301,VOLKSWAGEN POLO 6R 1.2 2011.,Volkswagen,Polo,Polo 6R,,2011,Polo 6R,1.2 benzin
+302,Citroën c3 1.4 HDi touring servisna knjiga,Citroën,C3,,1.4 HDi,,C3 2,1.4 HDi
+303,"Polo 198.000km 1,4 tdi panorama 2007 god",Volkswagen,Polo,Polo 9N,1.4 TDI,2007,Polo 9N,1.4 TDI
+304,prodajem pandu 2 automatik reg do 2027 1.3 Multijet 2003god kombi,Fiat,Panda,Panda 2,1.3 Multijet,2003,Panda 2,1.3 Multijet
+305,Tucson dpf alu felne god. 2020 alu felne,Hyundai,Tucson,,,2020,Tucson NX4,1.6 T-GDI
+306,prodajem mercedez A klasa reg do 2027 xenon A 180 CDI tek uvezen 2008,Mercedes-Benz,A klasa,A klasa W169,A 180 CDI,2008,A klasa W169,A 180 CDI
+307,Passat 2.0tdi 6 brzina,Volkswagen,Passat,,2.0 TDI,,Passat B8,2.0 TDI
+308,prodajem doblo I 1.4 variant,Fiat,Doblo,Doblo 1,1.4 benzin,,Doblo 1,1.4 benzin
+309,X5 E70 XDRIVE 30D GOD. 2006,BMW,X5,X5 E70,X5 30d,2006,X5 E70,X5 30d
+310,Volkswagen Passat B6 1.8 TSI limuzina,Volkswagen,Passat,Passat B6,1.8 TSI,,Passat B6,1.8 TSI
+311,prodajem C3 1.5 BlueHDi,Citroën,C3,,1.5 BlueHDi,,C3 3,1.5 BlueHDi
+312,prodajem skoda superb panorama 2 1.6 dizel,Škoda,Superb,Superb 2,1.6 TDI,,Superb 2,1.6 TDI
+313,PRODAJEM MAZDA 3 BK 1.6 BENZIN HITNO LIMUZINA REG DO 2027 DPF,Mazda,3,3 BK,1.6 benzin,,3 BK,1.6 benzin
+314,superb 1.6tdi,Škoda,Superb,,1.6 TDI,,Superb 2,1.6 TDI
+315,продајем yариса 2 1.4 панорама,Toyota,Yaris,Yaris 2,1.4 D-4D,,Yaris 2,1.4 D-4D
+316,opel Vectra B 2.0 dizel,Opel,Vectra,Vectra B,2.0 DTI,,Vectra B,2.0 DTI
+317,Suzuki svift 2 1.3 2008 god touring,Suzuki,Swift,Swift 2,,2008,Swift 2,1.3 DDiS
+318,honda Civic 10 prvi vlasnik 1.5 benzin god. 2018,Honda,Civic,Civic 10,1.5 benzin,2018,Civic 10,1.5 benzin
+319,Corolla 1.8 god. 2026,Toyota,Corolla,Corolla E21,1.8 hibrid,2026,Corolla E21,1.8 hibrid
+320,prodajem A4 185000 km koza 2.0tfsi kuka god. 2024,Audi,A4,A4 B9,2.0 TFSI,2024,A4 B9,2.0 TFSI
+321,peugeot 207 1.6vti automatik 2011god touring,Peugeot,207,207,1.6 VTi,2011,207,1.6 VTi
+322,Megane iv 2016god,Renault,Megane,Megane 4,,2016,Megane 4,1.3 TCe
+323,Micra K13 1.2 2015 god variant,Nissan,Micra,Micra K13,1.2 benzin,2015,Micra K13,1.2 benzin
+324,prodajem dacija dustera 185000 km 1.6 benzin uvoz nemacka,Dacia,Duster,,1.6 benzin,,Duster 1,1.6 benzin
+325,zastava prvi vlasnik stjoadin km 210000 panorama 1.1 benzin,Zastava,101,101,1.1 benzin,,101,1.1 benzin
+326,HYUNDAI I30 1.6 BENZIN 2008. 198.000KM XENON 185000 KM,Hyundai,i30,i30 FD,1.6 benzin,2008,i30 FD,1.6 benzin
+327,prodajem Zastava extra stanje yugu 2005 god,Zastava,Yugo,Yugo,,2005,Yugo,1.1 benzin
+328,Hyundai Tucson 1 2.0 god. 2005,Hyundai,Tucson,Tucson 1,,2005,Tucson 1,2.0 benzin
+329,prodajem passat B8 1.5 TSI odlicno stanje 6 brzina,Volkswagen,Passat,Passat B8,1.5 TSI,,Passat B8,1.5 TSI
+330,"KIA SPORTAGE 2 HITNO 2,0 CRDI 2004GOD",Kia,Sportage,Sportage 2,2.0 CRDi,2004,Sportage 2,2.0 CRDi
+331,MAZDA 6 2.2 DIZEL GOD. 2008 AVANT UVOZ NEMACKA,Mazda,6,6 GH,2.2 dizel,2008,6 GH,2.2 dizel
+332,Clio xenon god. 2019,Renault,Clio,,,2019,Clio 4,0.9 TCe
+333,C klasa W206 c 220 d koza 2021 god,Mercedes-Benz,C klasa,C klasa W206,C 220 d,2021,C klasa W206,C 220 d
+334,Mercedes-Benz C klasa c 220 d 2021. top stanje,Mercedes-Benz,C klasa,,C 220 d,2021,C klasa W205,C 220 d
+335,Serija 5 xenon odlicno stanje alu felne 520d,BMW,Serija 5,,520d,,Serija 5 G30,520d
+336,prodajem Opel zafiru koza 1.6 benzin servisna knjiga 2005 god,Opel,Zafira,Zafira,1.6 benzin,2005,Zafira,1.6 benzin
+337,prodajem Mercedes-Benz C klasa W205 C 200 d 2015god,Mercedes-Benz,C klasa,C klasa W205,C 200 d,2015,C klasa W205,C 200 d
+338,prodajem sportagu automatik ii 2.0crdi,Kia,Sportage,Sportage 2,2.0 CRDi,,Sportage 2,2.0 CRDi
+339,Vectra B 1.6 limuzina,Opel,Vectra,Vectra B,1.6 benzin,,Vectra B,1.6 benzin
+340,vw tiguan 1.5tsi extra stanje 2020.,Volkswagen,Tiguan,Tiguan 2,1.5 TSI,2020,Tiguan 2,1.5 TSI
+341,Toyota yaris 2 extra stanje 185000 km uvoz nemacka 2009 god,Toyota,Yaris,Yaris 2,,2009,Yaris 2,1.4 D-4D
+342,PRODAJEM PEUGOT 307 1.6,Peugeot,307,307,,,307,1.6 benzin
+343,CITROËN BERLINGO PANORAMA I EXTRA STANJE 1.9 D PANORAMA,Citroën,Berlingo,Berlingo 1,1.9 D,,Berlingo 1,1.9 D
+344,Peugeot garaziran 308 2008.,Peugeot,308,308 T7,,2008,308 T7,1.6 VTi
+345,a4 2011god odlicno stanje,Audi,A4,A4 B8,,2011,A4 B8,3.0 TDI
+346,prodajem Serija 3 G20 panorama 320d 2022. tek uvezen,BMW,Serija 3,Serija 3 G20,320d,2022,Serija 3 G20,320d
+347,Yugo 1989,Zastava,Yugo,Yugo,,1989,Yugo,1.1 benzin
+348,Renault kangu ii zamena moguca 1.5dci 198.000km god. 2008 km 210000,Renault,Kangoo,Kangoo 2,1.5 dCi,2008,Kangoo 2,1.5 dCi
+349,RENAULT KANGOO GOD. 2013 UVOZ NEMACKA VARIANT,Renault,Kangoo,Kangoo 2,,2013,Kangoo 2,1.5 dCi
+350,Audi A6 C6 2.0 TDI hitno god. 2008,Audi,A6,A6 C6,2.0 TDI,2008,A6 C6,2.0 TDI
+351,mesedes E klasa koza prvi vlasnik W212 full oprema e350,Mercedes-Benz,E klasa,E klasa W212,E 350 CDI,,E klasa W212,E 350 CDI
+352,zastava 101 1.1 benzin 2008 prvi vlasnik,Zastava,101,101,1.1 benzin,2008,101,1.1 benzin
+353,Rapid 1.6 dizel,Škoda,Rapid,Rapid,1.6 TDI,,Rapid,1.6 TDI
+354,c3 2 reg do 2027 1.6 dizel,Citroën,C3,C3 2,1.6 HDi,,C3 2,1.6 HDi
+355,prodajem BMW Serija 5 F10 top stanje god. 2012,BMW,Serija 5,Serija 5 F10,,2012,Serija 5 F10,530d
+356,Serija 5 fiksno 520d 2007,BMW,Serija 5,Serija 5 E60,520d,2007,Serija 5 E60,520d
+357,prodajem Nissan Micra 1.4 benzin 2004god variant 6 brzina,Nissan,Micra,Micra K12,1.4 benzin,2004,Micra K12,1.4 benzin
+358,audi A3 1.6 god. 2005,Audi,A3,A3 8P,1.6 benzin,2005,A3 8P,1.6 benzin
+359,civic 8 koza 1.8 185000 km 2008god uvoz nemacka,Honda,Civic,Civic 8,1.8 benzin,2008,Civic 8,1.8 benzin
+360,Peugeot 206 reg do 2027 km 210000 full oprema,Peugeot,206,206,,,206,1.4 HDi
+361,A klasa W177 hitno A 200 2019 god servisna knjiga navigacija,Mercedes-Benz,A klasa,A klasa W177,A 200,2019,A klasa W177,A 200
+362,"A6 3,0 TDI",Audi,A6,,3.0 TDI,,A6 C6,3.0 TDI
+363,prodajem meganu full oprema 1.9 dCi garaziran god. 2008 garaziran,Renault,Megane,,1.9 dCi,2008,Megane 2,1.9 dCi
+364,Megane 1.4 odlicno stanje 2002.,Renault,Megane,Megane 2,1.4 benzin,2002,Megane 2,1.4 benzin
+365,Audi A3 8V god. 2015 touring,Audi,A3,A3 8V,,2015,A3 8V,2.0 TDI
+366,prodajem Peugeot 206 2.0 HDi panorama,Peugeot,206,206,2.0 HDi,,206,2.0 HDi
+367,PRODAJEM DACIA DUTSER SERVISNA KNJIGA ALU FELNE VARIANT FIKSNO,Dacia,Duster,,,,Duster 1,1.6 benzin
+368,Zafira 2010.,Opel,Zafira,Zafira,,2010,Zafira,1.7 CDTI
+369,Leon 185000 km 1M 1.9 TDI,Seat,Leon,Leon 1M,1.9 TDI,,Leon 1M,1.9 TDI
+370,berlingo 2 1.6 dizel 2009god,Citroën,Berlingo,Berlingo 2,,2009,Berlingo 2,1.6 HDi
+371,Peugeot 207 2013.,Peugeot,207,207,,2013,207,1.6 VTi
+372,Corsa navigacija top stanje F 1.5,Opel,Corsa,Corsa F,1.5 dizel,,Corsa F,1.5 dizel
+373,dacija Duster 1.5 dizel 2011 prvi vlasnik,Dacia,Duster,Duster 1,1.5 dCi,2011,Duster 1,1.5 dCi
+374,RENAULT CLIO GOD. 2001,Renault,Clio,Clio 2,,2001,Clio 2,1.4 benzin
+375,a class a200 god. 2013,Mercedes-Benz,A klasa,A klasa W176,A 200,2013,A klasa W176,A 200
+376,"Audi A6 tek uvezen C8 3,0 tdi 2018. extra stanje",Audi,A6,A6 C8,3.0 TDI,2018,A6 C8,3.0 TDI
+377,VOLKSWAGEN POLO HITNO FIKSNO 2005 GOD SW TEK UVEZEN,Volkswagen,Polo,Polo 9N,,2005,Polo 9N,1.9 TDI
+378,HYUNDAI ODLICNO STANJE I30 1.6,Hyundai,i30,,,,i30 GD,1.6 benzin
+379,"рапид 1,2 тси одлицно стање",Škoda,Rapid,Rapid,1.2 TSI,,Rapid,1.2 TSI
+380,Škoda Fabia 1.9 TDI god. 2006 xenon,Škoda,Fabia,Fabia 1,1.9 TDI,2006,Fabia 1,1.9 TDI
+381,BMW X5 x5 3.0i 2005god,BMW,X5,X5 E53,X5 3.0i,2005,X5 E53,X5 3.0i
+382,Micra K13 1.2 benzin 2017god automatik,Nissan,Micra,Micra K13,1.2 benzin,2017,Micra K13,1.2 benzin
+383,x5 G05 X5 40d prvi vlasnik 2023god,BMW,X5,X5 G05,X5 40d,2023,X5 G05,X5 40d
+384,Passat 1.4 TSI uvoz nemacka 2012god,Volkswagen,Passat,Passat B7,1.4 TSI,2012,Passat B7,1.4 TSI
+385,панда,Fiat,Panda,,,,Panda 3,1.2 benzin
+386,INSIGNIA 2.0 2009.,Opel,Insignia,Insignia A,2.0 CDTI,2009,Insignia A,2.0 CDTI
+387,Škoda Rapid 1.6 dizel fiksno kuka 2012 god,Škoda,Rapid,Rapid,1.6 TDI,2012,Rapid,1.6 TDI
+388,C3 1.5 BlueHDi god. 2021,Citroën,C3,C3 3,1.5 BlueHDi,2021,C3 3,1.5 BlueHDi
+389,Polo 1.6 TDI 2019god hitno 198.000km servisna knjiga,Volkswagen,Polo,Polo AW,1.6 TDI,2019,Polo AW,1.6 TDI
+390,Peugeot 206,Peugeot,206,206,,,206,1.4 benzin
+391,doblo ii dpf 2021 alu felne,Fiat,Doblo,Doblo 2,,2021,Doblo 2,1.3 Multijet
+392,Punto 1999god kuka,Fiat,Punto,Punto 2,,1999,Punto 2,1.9 JTD
+393,Ford focus ii 1.6 TDCi,Ford,Focus,Focus 2,1.6 TDCi,,Focus 2,1.6 TDCi
+394,CORSA 1.0 BENZIN 185000 KM 2003. KM 210000 EXTRA STANJE,Opel,Corsa,Corsa C,1.0 benzin,2003,Corsa C,1.0 benzin
+395,Opel zafira tek uvezen 1.9 CDTI 2012,Opel,Zafira,Zafira,1.9 CDTI,2012,Zafira,1.9 CDTI
+396,fiat 500 navigacija 2018god,Fiat,500,500,,2018,500,1.2 benzin
+397,Golf 1997god hecbek panorama 185000 km,Volkswagen,Golf,Golf 4,,1997,Golf 4,1.9 SDI
+398,Mercedes-Benz E klasa navigacija koza E 320 CDI tek uvezen,Mercedes-Benz,E klasa,,E 320 CDI,,E klasa W211,E 320 CDI
+399,Seat leon reg do 2027 1.9 TDI garaziran,Seat,Leon,,1.9 TDI,,Leon 1M,1.9 TDI
+400,prodajem citroem Berlingo 1 1.9 D god. 2002,Citroën,Berlingo,Berlingo 1,1.9 D,2002,Berlingo 1,1.9 D

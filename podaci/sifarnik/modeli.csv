@@ -1,0 +1,61 @@
+marka,model,aliasi,regex,samo_uz_marku
+Volkswagen,Golf,golf,,ne
+Volkswagen,Passat,passat|pasat,,ne
+Volkswagen,Polo,polo,,ne
+Volkswagen,Tiguan,tiguan,,ne
+Opel,Astra,astra,,ne
+Opel,Corsa,corsa|korsa,,ne
+Opel,Insignia,insignia|insignija,,ne
+Opel,Vectra,vectra|vektra,,ne
+Opel,Zafira,zafira,,ne
+Škoda,Octavia,octavia|oktavia|oktavija,,ne
+Škoda,Fabia,fabia|fabija,,ne
+Škoda,Superb,superb,,ne
+Škoda,Rapid,rapid,,ne
+Audi,A3,a3,,ne
+Audi,A4,a4,,ne
+Audi,A6,a6,,ne
+BMW,Serija 3,serija 3|3 serija|series 3|trojka,\b3[1-4]\d\s?[dei]\b,ne
+BMW,Serija 5,serija 5|5 serija|series 5|petica,\b5[1-5]\d\s?[dei]\b,ne
+BMW,X5,x5,,ne
+Mercedes-Benz,C klasa,c klasa|c class|c klase,\bc\s?(160|180|200|220|230|250|270|300|320|350)\b,ne
+Mercedes-Benz,E klasa,e klasa|e class|e klase,\be\s?(200|220|240|250|270|280|300|320|350|400|500)\b,ne
+Mercedes-Benz,A klasa,a klasa|a class|a klase,\ba\s?(140|150|160|170|180|200|220|250)\b,ne
+Renault,Clio,clio|klio,,ne
+Renault,Megane,megane|megan|megane,,ne
+Renault,Kangoo,kangoo|kangu|kango,,ne
+Peugeot,206,206,,da
+Peugeot,207,207,,da
+Peugeot,307,307,,da
+Peugeot,308,308,,da
+Citroën,C3,c3,,ne
+Citroën,C4,c4,,ne
+Citroën,Berlingo,berlingo,,ne
+Fiat,Punto,punto,,ne
+Fiat,500,500|cinquecento,,da
+Fiat,Doblo,doblo|doblò,,ne
+Fiat,Panda,panda,,ne
+Ford,Focus,focus|fokus,,ne
+Ford,Fiesta,fiesta|fiesta,,ne
+Ford,Mondeo,mondeo,,ne
+Toyota,Yaris,yaris|jaris,,ne
+Toyota,Corolla,corolla|korola,,ne
+Hyundai,i30,i30,,ne
+Hyundai,Tucson,tucson|tuson,,ne
+Kia,Ceed,ceed|cee d|cee'd,,ne
+Kia,Sportage,sportage|sportidz,,ne
+Dacia,Sandero,sandero,,ne
+Dacia,Logan,logan,,ne
+Dacia,Duster,duster,,ne
+Seat,Leon,leon,,ne
+Seat,Ibiza,ibiza,,ne
+Zastava,Yugo,yugo|jugo|koral|yugo koral,,ne
+Zastava,101,101|skala|stojadin|kec,,da
+Zastava,Florida,florida,,ne
+Mazda,3,3|mazda3,,da
+Mazda,6,6|mazda6,,da
+Nissan,Qashqai,qashqai|kaskaj|kaškaj|qasqai,,ne
+Nissan,Micra,micra|mikra,,ne
+Suzuki,Swift,swift|svift,,ne
+Suzuki,Vitara,vitara,,ne
+Honda,Civic,civic|sivik,,ne

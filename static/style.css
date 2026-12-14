@@ -1,0 +1,89 @@
+/* Jednostavan, čitljiv izgled. Sistemski font da š ž č ć đ izgledaju isto kao ostala slova. */
+:root {
+  --pozadina: #f5f6f8; --kartica: #ffffff; --tekst: #1d2330; --sivo: #667085; --linija: #e3e6eb;
+  --plava: #1f5fd6; --zelena: #1a7f4b; --zuta: #b26b00; --crvena: #c0392b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--pozadina); color: var(--tekst);
+  font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+header { background: var(--kartica); border-bottom: 1px solid var(--linija); padding: 18px 28px 0; }
+h1 { margin: 0; font-size: 22px; }
+h3 { margin: 26px 0 8px; font-size: 16px; }
+.podnaslov { margin: 4px 0 14px; color: var(--sivo); }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+.tab { border: 0; background: none; padding: 10px 14px; font: inherit; color: var(--sivo); cursor: pointer;
+  border-bottom: 3px solid transparent; }
+.tab.aktivan { color: var(--tekst); border-bottom-color: var(--plava); font-weight: 600; }
+main { max-width: 1100px; margin: 0 auto; padding: 22px 28px 60px; }
+.panel { display: none; }
+.panel.aktivan { display: block; }
+.uputstvo { color: var(--sivo); margin-top: 0; }
+code { background: #eef0f3; padding: 1px 5px; border-radius: 4px; font-size: 13px; }
+
+.polje-omot { background: var(--kartica); border: 1px solid var(--linija); border-radius: 10px; padding: 16px; }
+label { font-weight: 600; display: block; margin-bottom: 6px; }
+#naslov { width: 100%; font: inherit; font-size: 17px; padding: 11px 13px; border: 1px solid #c9ced6; border-radius: 8px; }
+#naslov:focus { outline: 2px solid var(--plava); border-color: transparent; }
+.primeri { margin-top: 8px; color: var(--sivo); font-size: 13px; }
+.primeri a { margin-right: 10px; color: var(--plava); }
+.predlozi { list-style: none; margin: 10px 0 0; padding: 0; }
+.predlog { padding: 8px 11px; border: 1px solid var(--linija); border-radius: 7px; margin-bottom: 5px; cursor: pointer; }
+.predlog:hover { border-color: var(--plava); background: #f0f5ff; }
+.predlog-model { color: var(--sivo); }
+.izabrano { padding: 9px 11px; background: #eaf7f0; border-radius: 7px; color: var(--zelena); }
+
+.kartica { background: var(--kartica); border: 1px solid var(--linija); border-radius: 10px; padding: 16px; margin-top: 16px; }
+.skriveno { display: none !important; }
+.status { font-weight: 600; padding: 7px 11px; border-radius: 7px; display: inline-block; margin-bottom: 12px; }
+.status-AUTOMATSKI { background: #eaf7f0; color: var(--zelena); }
+.status-PROVERA { background: #fff4e0; color: var(--zuta); }
+.status-NEPREPOZNATO { background: #fdecea; color: var(--crvena); }
+.mini { font-size: 12px; padding: 2px 7px; border-radius: 5px; font-weight: 600; }
+.dve-kolone { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media (max-width: 720px) { .dve-kolone { grid-template-columns: 1fr; } }
+.polja { display: grid; grid-template-columns: 110px 1fr; margin: 0; row-gap: 4px; }
+.polja dt { color: var(--sivo); }
+.polja dd { margin: 0; font-weight: 600; }
+.prazno { color: #b0b6c0; font-weight: 400; }
+.traka { display: grid; grid-template-columns: 90px 1fr 44px; align-items: center; gap: 8px; margin-bottom: 7px; font-size: 13px; }
+.traka-naziv { color: var(--sivo); }
+.traka-okvir { height: 9px; background: #edf0f3; border-radius: 5px; overflow: hidden; }
+.traka-puna { display: block; height: 100%; border-radius: 5px; }
+.traka-puna.dobro { background: var(--zelena); } .traka-puna.srednje { background: #e0a020; } .traka-puna.lose { background: var(--crvena); }
+.traka-broj { text-align: right; }
+.razlozi { margin-top: 10px; font-size: 14px; }
+.razlozi ul { margin: 4px 0 0; padding-left: 20px; }
+details { margin-top: 12px; color: var(--sivo); font-size: 14px; }
+summary { cursor: pointer; }
+
+button, .dugme-fajl { font: inherit; padding: 8px 14px; border: 1px solid #c9ced6; border-radius: 7px; background: var(--kartica); cursor: pointer; }
+button:hover, .dugme-fajl:hover { border-color: var(--plava); }
+button.glavno { background: var(--plava); color: #fff; border-color: var(--plava); }
+.dugme-fajl { display: inline-block; font-weight: 400; margin: 0; }
+.dugme-fajl input { display: none; }
+.dugmad { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 16px; }
+
+.brojke { display: flex; gap: 12px; flex-wrap: wrap; margin: 6px 0 12px; }
+.brojke div { background: var(--kartica); border: 1px solid var(--linija); border-radius: 10px; padding: 10px 16px; min-width: 120px; }
+.brojke b { display: block; font-size: 24px; }
+.brojke span { color: var(--sivo); font-size: 13px; }
+.brojke .ok b, td.ok { color: var(--zelena); } .brojke .pazi b, td.pazi { color: var(--zuta); } .brojke .lose b, td.lose { color: var(--crvena); }
+.istaknuto { font-size: 16px; background: #eaf7f0; padding: 10px 13px; border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; background: var(--kartica); border: 1px solid var(--linija); }
+th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--linija); vertical-align: top; }
+th { background: #f0f2f5; font-weight: 600; }
+th small { font-weight: 400; color: var(--sivo); }
+table.mala { font-size: 13px; }
+.greska { color: var(--crvena); }
+
+.stavka-naslov { font-weight: 600; font-size: 16px; }
+.izbor { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 12px; }
+.izbor select { font: inherit; padding: 7px; border: 1px solid #c9ced6; border-radius: 7px; max-width: 220px; }
+.alias-red { margin-top: 12px; font-size: 14px; color: var(--sivo); }
+.rec { display: inline-block; margin: 4px 10px 0 0; color: var(--tekst); font-weight: 600; }
+.rec button { padding: 3px 8px; font-size: 13px; font-weight: 400; }
+.ai-odgovor { margin-top: 8px; font-size: 14px; color: var(--plava); }
+
+.poruka { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: #1d2330; color: #fff;
+  padding: 11px 18px; border-radius: 8px; box-shadow: 0 6px 20px rgba(0,0,0,.2); max-width: 90%; }
+#lista { width: 100%; box-sizing: border-box; font: 15px/1.5 ui-monospace, Menlo, Consolas, monospace; padding: 10px; border: 1px solid var(--linija); border-radius: 10px; }
