@@ -4,6 +4,7 @@
   "sifarnik/sifarnik.py",
   "sifarnik/matcher.py",
   "sifarnik/proizvodi.py",
+  "sifarnik/kvalitet.py",
   "podaci/sifarnik/generacije.csv",
   "podaci/sifarnik/marke.csv",
   "podaci/sifarnik/modeli.csv",

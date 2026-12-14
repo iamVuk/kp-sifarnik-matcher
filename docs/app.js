@@ -10,6 +10,7 @@ const $ = (id) => document.getElementById(id);
 let web = null;            // Python modul web.py
 let tajmer = null;
 let desetPrikazan = false;
+let markeAuta = [];        // [{marka, modeli: [{naziv}]}] iz šifarnika, za ručnu proveru
 
 const IME_KATEGORIJE = { automobili: "Automobili", telefoni: "Telefoni", gume: "Gume", patike: "Patike" };
 
@@ -64,6 +65,7 @@ function spremno() {
   $("ucitavanje").hidden = true;
   document.querySelectorAll("input, select, button").forEach((el) => { el.disabled = false; });
   prikaziKatalog();
+  prikaziNaucene(pyJson(web.nauceni));
   const { zapisi } = pyJson(web.deset_zapisa, "");
   $("deset-lista").replaceChildren(...zapisi.map((z) => el("li", {}, z)));
   predlozi(); // ako je korisnik već nešto upisao dok se Python učitavao
@@ -115,7 +117,88 @@ function predlozi() {
     return;
   }
   okvir.append(odg.siguran ? karticaSigurno(odg) : karticaProvera(odg));
+  if (!odg.siguran) {
+    okvir.append(odg.ucenje ? formaRucneProvere(odg)
+      : el("p", { class: "sitno samo-auto" },
+          "Učenje iz ručne provere za sada postoji za šifarnik automobila."));
+  }
 }
+
+function naucenoRed(odg) {
+  if (!odg.nauceno || !odg.nauceno.length) return null;
+  return el("p", { class: "nauceno" }, "naučeno iz ručne provere: " + odg.nauceno.join(", "));
+}
+
+// ---------------------------------------------------------------- ručna provera i učenje
+function formaRucneProvere(odg) {
+  const forma = el("form", { class: "rucna", novalidate: "" });
+  const reci = odg.ucenje.reci || [];
+
+  const alias = el("input", { type: "text", id: "ucenje-alias", maxlength: "30",
+                              autocomplete: "off", spellcheck: "false" });
+  alias.value = reci[0] || "";
+  const predlozeneReci = el("datalist", { id: "ucenje-reci" }, ...reci.map((r) => el("option", { value: r })));
+  alias.setAttribute("list", "ucenje-reci");
+
+  const marka = el("select", { id: "ucenje-marka" }, el("option", { value: "" }, "Izaberi marku…"),
+    ...markeAuta.map((mk) => el("option", { value: mk.marka }, mk.marka)));
+  marka.value = odg.ucenje.marka || "";
+  const model = el("select", { id: "ucenje-model" });
+  const popuniModele = () => {
+    const mk = markeAuta.find((m) => m.marka === marka.value);
+    model.replaceChildren(el("option", { value: "" }, "samo marka"),
+      ...(mk ? mk.modeli : []).map((m) => el("option", { value: m.naziv }, m.naziv)));
+    model.disabled = !mk;
+  };
+  popuniModele();
+  marka.addEventListener("change", popuniModele);
+
+  const poruka = el("p", { class: "poruka", role: "status" });
+  forma.append(
+    el("h3", {}, "Ručna provera: šta je ovo?"),
+    el("p", { class: "sitno" }, "Izaberi marku (i model ako treba). Reč iz naslova postaje novi alias u šifarniku automobila."),
+    el("div", { class: "polja" },
+      el("label", { class: "polje" }, el("span", {}, "Reč iz naslova"), alias, predlozeneReci),
+      el("label", { class: "polje" }, el("span", {}, "Marka"), marka),
+      el("label", { class: "polje" }, el("span", {}, "Model (ako treba)"), model),
+      el("button", { type: "submit", class: "glavno", id: "ucenje-potvrdi" }, "Potvrdi")),
+    poruka);
+
+  forma.addEventListener("submit", (e) => {
+    e.preventDefault();
+    const tekst = alias.value.trim();
+    if (!tekst) return greska(poruka, "Upiši reč koju treba naučiti.");
+    if (tekst.length > 30) return greska(poruka, "Reč je predugačka: najviše 30 znakova.");
+    const odgovor = pyJson(web.nauci, tekst, marka.value, model.value);
+    if (!odgovor.ok) return greska(poruka, odgovor.greska);
+    prikaziNaucene(odgovor.nauceni);
+    osveziPosleUcenja();
+  });
+  return forma;
+}
+
+function greska(p, tekst) {
+  p.className = "poruka greska-tekst";
+  p.textContent = tekst;
+}
+
+function prikaziNaucene(lista) {
+  const ul = $("nauceni-lista");
+  ul.replaceChildren(...(lista.length ? lista.map((n) => el("li", {}, n.opis))
+    : [el("li", { class: "prazno-stavka" }, "Još ništa. Upiši na primer „pezo 207” i potvrdi marku u ručnoj proveri.")]));
+  $("vrati").disabled = !lista.length;
+}
+
+function osveziPosleUcenja() {
+  predlozi();
+  if (desetPrikazan) prikaziDeset();
+}
+
+$("vrati").addEventListener("click", () => {
+  if (!web) return;
+  prikaziNaucene(pyJson(web.vrati_na_pocetno));
+  osveziPosleUcenja();
+});
 
 function redovi(odg) {
   const r = [];
@@ -151,7 +234,8 @@ function karticaSigurno(odg) {
   return el("div", { class: "rezultat sigurno" },
     el("span", { class: "znacka" }, "Predlog proizvoda"),
     el("p", { class: "rezultat-naslov" }, naziv),
-    dl(parovi));
+    dl(parovi),
+    naucenoRed(odg));
 }
 
 function karticaProvera(odg) {
@@ -165,7 +249,8 @@ function karticaProvera(odg) {
   return el("div", { class: "rezultat provera" },
     el("span", { class: "znacka" }, "Ide na ručnu proveru"),
     el("p", { class: "rezultat-naslov" }, "Nije dovoljno sigurno za automatski predlog"),
-    dl(parovi));
+    dl(parovi),
+    naucenoRed(odg));
 }
 
 $("naslov").addEventListener("input", () => {
@@ -221,6 +306,7 @@ $("deset-kategorija").addEventListener("change", () => { if (desetPrikazan) prik
 // ---------------------------------------------------------------- 3) Šta šifarnik zna
 function prikaziKatalog() {
   const k = pyJson(web.katalog);
+  markeAuta = k.automobili;
   const brojModela = (lista) => lista.reduce((s, m) => s + m.modeli.length, 0);
   const opis = (marke) => `${oblik(marke.length, MARKA)}, ${oblik(brojModela(marke), MODEL)}`;
   $("katalog-brojevi").textContent = Object.entries(k)

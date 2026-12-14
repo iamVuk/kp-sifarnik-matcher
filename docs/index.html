@@ -25,6 +25,9 @@
 
     <section class="kartica" aria-labelledby="naslov-postavi">
       <h2 id="naslov-postavi">Postavi oglas</h2>
+      <p class="opis">Šta alat ne zna sigurno, ide na ručnu proveru. Kad čovek tamo kaže šta je
+        zapis, ispravka postaje pravilo (novi alias), pa sledeći put isti zapis prolazi automatski.
+        Naučeno važi samo u ovom pregledaču dok je stranica otvorena; ništa se ne čuva na serveru.</p>
       <div class="polja">
         <label class="polje naslov-polje">
           <span>Naslov oglasa</span>
@@ -87,6 +90,19 @@
             <button type="button" disabled>frižider Gorenje</button>
           </div>
         </div>
+        <div class="grupa-primera">
+          <span class="oznaka-grupe">Učenje</span>
+          <div class="dugmici">
+            <button type="button" disabled>pezo 207</button>
+            <button type="button" disabled>pezo 307</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="nauceni-blok">
+        <h3>Naučeni aliasi u ovoj sesiji</h3>
+        <ul id="nauceni-lista" class="nauceni-lista"></ul>
+        <button id="vrati" type="button" disabled>Vrati na početno</button>
       </div>
     </section>
 

@@ -188,3 +188,19 @@ footer a { color: var(--akcenat); }
   dl.podaci { grid-template-columns: 1fr; gap: 0; }
   dl.podaci dd { margin-bottom: 6px; }
 }
+
+/* Ručna provera i učenje aliasa */
+.rucna { margin-top: 12px; border: 1px solid var(--linija); border-radius: 8px; padding: 12px 16px 14px; background: #fff; }
+.rucna h3 { margin: 0 0 4px; color: var(--tekst); font-size: 1rem; }
+.rucna .sitno { margin: 0 0 10px; }
+.rucna .polja .polje { flex: 1 1 150px; }
+.rucna input[type="text"] { font-size: 1rem; }
+.rucna select { width: 100%; }
+.poruka { margin: 10px 0 0; font-size: 0.92rem; }
+.poruka:empty { display: none; }
+.poruka.greska-tekst { color: var(--provera); font-weight: 600; }
+.nauceno { margin: 10px 0 0; font-size: 0.92rem; color: var(--sigurno); font-weight: 600; }
+.samo-auto { margin: 10px 0 0; }
+.nauceni-blok { margin-top: 22px; border-top: 1px solid var(--linija); padding-top: 4px; }
+.nauceni-lista { margin: 0 0 12px; padding-left: 1.2em; }
+.nauceni-lista li.prazno-stavka { list-style: none; margin-left: -1.2em; color: var(--sivo); }

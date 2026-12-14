@@ -27,7 +27,7 @@ KOREN = Path(__file__).resolve().parent.parent
 CILJ = KOREN / "docs" / "py"
 
 # Samo moduli koje stranica koristi (llm.py i kvalitet.py ne trebaju u pregledaču).
-MODULI = ["__init__.py", "normalizacija.py", "sifarnik.py", "matcher.py", "proizvodi.py"]
+MODULI = ["__init__.py", "normalizacija.py", "sifarnik.py", "matcher.py", "proizvodi.py", "kvalitet.py"]
 # aliasi_dodatni.csv su lokalne odluke iz ručne provere (nisu u git-u), pa ne idu na web.
 PRESKOCI = {"aliasi_dodatni.csv"}
 
